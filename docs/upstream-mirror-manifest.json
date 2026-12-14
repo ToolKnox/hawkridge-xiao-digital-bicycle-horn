@@ -1,0 +1,847 @@
+{
+ "kind": "instructables",
+ "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/",
+ "instructable_id": "ENDSKG6LPVH1IJG",
+ "title": "Digital Bicycle Horn With Customizable Sound",
+ "author": "gokux",
+ "license": {
+  "fullName": "Attribution-NonCommercial-ShareAlike",
+  "shortName": "by-nc-sa",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "publishDate": "2023-12-11 22:41:34.0",
+ "modifiedDate": "2026-01-05 22:42:31.0",
+ "json_sha256": "fbe769e83b87576c1616c7290a736c91c096fed56d502aa7da4a28dde76dd91c",
+ "files": [
+  {
+   "path": "images/step00-00-FJIAB0DLQ0XCTTY.jpg",
+   "step": 0,
+   "step_title": "Digital Bicycle Horn With Customizable Sound",
+   "name": "cFover.jpg",
+   "image": true,
+   "download_url": "https://content.instructables.com/FJI/AB0D/LQ0XCTTY/FJIAB0DLQ0XCTTY.jpg",
+   "bytes": 379480,
+   "sha256": "2dc25c922ec4a40f779135d2d71bedfa73667237457e60343add55253d6fed85",
+   "width": 3170,
+   "height": 2617
+  },
+  {
+   "path": "images/step01-00-F3VU4GRLPWN0FN9.jpg",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "fution 360 cover image.jpg",
+   "image": true,
+   "download_url": "https://content.instructables.com/F3V/U4GR/LPWN0FN9/F3VU4GRLPWN0FN9.jpg",
+   "bytes": 195666,
+   "sha256": "7978a678f98207263fb00638dbc5596b9984899366ac1d0dd3fda086f96dc64f",
+   "width": 4000,
+   "height": 2116
+  },
+  {
+   "path": "files/BUTTON CAP.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "BUTTON CAP.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FBI/28T1/LPWN0GR4/FBI28T1LPWN0GR4.stl",
+   "bytes": 416484,
+   "sha256": "b5051b311be3323a07ff4a257a2d22e4df708152becb8763e915066996dc6568",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/BUTTON MOUNT.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "BUTTON MOUNT.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FYP/66XK/LPWN0GR8/FYP66XKLPWN0GR8.stl",
+   "bytes": 444684,
+   "sha256": "572b253ca1af2b11bf29e4f7844589bd18785cc385e618358a90d812d2f2be52",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/BUTTON PAD MAIN BODY.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "BUTTON PAD MAIN BODY.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/F7I/CBNN/LPWN0GRD/F7ICBNNLPWN0GRD.stl",
+   "bytes": 240984,
+   "sha256": "be7f4743e1002b3cc3ceb70aa75644bd4370af87e8206e2ea04110301907cf80",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/BUTTON SUPPORT.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "BUTTON SUPPORT.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FBD/8ZZR/LPWN0GRE/FBD8ZZRLPWN0GRE.stl",
+   "bytes": 80684,
+   "sha256": "18104b4b6c90eedc516b1c457a9d893fdceca1ed0f526006c647cf9e9a5f9eee",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/cycle bell v1.step",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "cycle bell v1.step",
+   "image": false,
+   "download_url": "https://content.instructables.com/FYU/083Z/LPWN0GRS/FYU083ZLPWN0GRS.step",
+   "bytes": 11479791,
+   "sha256": "da8a912e88f799a27825bc548b5bad80af6737bc1aa981d1939b437735a49648",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/cycle mount.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "cycle mount.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FWW/JIZH/LPWN0GS0/FWWJIZHLPWN0GS0.stl",
+   "bytes": 214784,
+   "sha256": "4491c248d1a737909a3cb6afc9d6fa9e2dab2d7ac1dff4cefdfeb66345ba2e25",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/MAIN BODY.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "MAIN BODY.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FTD/XEK9/LPWN0GSJ/FTDXEK9LPWN0GSJ.stl",
+   "bytes": 322984,
+   "sha256": "881131e0001e014f47b3ab55f43f260f3a607f2b8541e280ea211cc5adf7d69b",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/SPEAKER GRILL.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "SPEAKER GRILL.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FKW/89YM/LPWN0GSU/FKW89YMLPWN0GSU.stl",
+   "bytes": 107184,
+   "sha256": "89be8d8aab2468222c0ca33e9902b2dd58b207eb98e723bc4fba72cd75fa935d",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "files/FRONT COVER.stl",
+   "step": 1,
+   "step_title": "Modeling in Autodesk Fusion 360",
+   "name": "FRONT COVER.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/F00/6PCO/LPWN0GUU/F006PCOLPWN0GUU.stl",
+   "bytes": 178684,
+   "sha256": "14d183e6db075f9f99a0656835c352e6cbb08f5b60f685d9a64238ee9c99ce1b",
+   "width": null,
+   "height": null
+  },
+  {
+   "path": "images/step02-00-FLK6B2WLPZHVUAF.jpg",
+   "step": 2,
+   "step_title": "3d Printing",
+   "name": "IMG_20231210_102126.jpg",
+   "image": true,
+   "download_url": "https://content.instructables.com/FLK/6B2W/LPZHVUAF/FLK6B2WLPZHVUAF.jpg",
+   "bytes": 582929,
+   "sha256": "907cb509c396fa463b7906f85eba559df794c2fb8d25d7ac64a82d4535aaa554",
+   "width": 4246,
+   "height": 3185
+  },
+  {
+   "path": "images/intro-00-FOM7W1WLQ0XCTOW.jpg",
+   "step": null,
+   "step_title": "intro files",
+   "name": "cFover.jpg",
+   "image": true,
+   "download_url": "https://content.instructables.com/FOM/7W1W/LQ0XCTOW/FOM7W1WLQ0XCTOW.jpg",
+   "bytes": 330428,
+   "sha256": "ea3aa906a6be5846d7ba070aa684a7f6138a9453b541a8b940a900f5ddc04bbd",
+   "width": 3170,
+   "height": 2617
+  },
+  {
+   "path": "images/intro-01-F218D9CLQ0XCSPH.jpg",
+   "step": null,
+   "step_title": "intro files",
+   "name": "How to mount my DIY electronic bicycle bell",
+   "image": true,
+   "download_url": "https://content.instructables.com/F21/8D9C/LQ0XCSPH/F218D9CLQ0XCSPH.jpg",
+   "bytes": 10304,
+   "sha256": "6ade27c02dee87b65b840455996c6b89f03a688c10e42ec6868d629a65521ac5",
+   "width": 480,
+   "height": 360
+  },
+  {
+   "path": "images/intro-02-F3FVA3DLPZHVUBA.jpg",
+   "step": null,
+   "step_title": "intro files",
+   "name": "cdcvn (3 of 6).jpg",
+   "image": true,
+   "download_url": "https://content.instructables.com/F3F/VA3D/LPZHVUBA/F3FVA3DLPZHVUBA.jpg",
+   "bytes": 276351,
+   "sha256": "d4e82fbcf5411330caaf9f32f852eb26279b307ad430807aec763d12fb302115",
+   "width": 3736,
+   "height": 1970
+  },
+  {
+   "path": "files/_dup/1-FRONT COVER.stl",
+   "step": null,
+   "step_title": "intro files",
+   "name": "FRONT COVER.stl",
+   "image": false,
+   "download_url": "https://content.instructables.com/FTZ/NXCB/LPWN0GS9/FTZNXCBLPWN0GS9.stl",
+   "bytes": 178684,
+   "sha256": "14d183e6db075f9f99a0656835c352e6cbb08f5b60f685d9a64238ee9c99ce1b",
+   "width": null,
+   "height": null,
+   "duplicate_of": "files/FRONT COVER.stl",
+   "identical_to_first": true
+  },
+  {
+   "path": "images/cover.jpg",
+   "step": null,
+   "name": "coverImage",
+   "image": true,
+   "download_url": "https://content.instructables.com/FW3/5VK8/LQ0XCTUG/FW35VK8LQ0XCTUG.jpg",
+   "bytes": 384698,
+   "sha256": "3c37bda79278c18863253fe9c4bc6908d8ebc94f0a56812dac9f553633b86ca7"
+  },
+  {
+   "path": "images/step00-inline-00-SR6D7685oLxi8pUBcTAZoJFq.jpg",
+   "step": 0,
+   "step_title": "Digital Bicycle Horn With Customizable Sound",
+   "name": "SR6D7685oLxi8pUBcTAZoJFq1pV47fsoq72J-YINUaDfFeC83zTZAL3ZGLWvcszawSoyL6QuyDqll12k__YncydFulLoWu92lLdpl6iMWxZxdQPdX9NcLcbPo1g_r7nOjfKUcRghZhy6jnaL-HeHtMU",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/SR6D7685oLxi8pUBcTAZoJFq1pV47fsoq72J-YINUaDfFeC83zTZAL3ZGLWvcszawSoyL6QuyDqll12k__YncydFulLoWu92lLdpl6iMWxZxdQPdX9NcLcbPo1g_r7nOjfKUcRghZhy6jnaL-HeHtMU",
+   "bytes": 168416,
+   "sha256": "c1b2a1e4b2031e286c96944f3916436d718ab1d03754e74ad5e2ab3f2f240467"
+  },
+  {
+   "path": "images/step03-inline-00-kB9Yv0n4EQn9vWI6VA7wLNqS.jpg",
+   "step": 3,
+   "step_title": "Voltage Setting on MT3608",
+   "name": "kB9Yv0n4EQn9vWI6VA7wLNqSeV_leOWuLtdtU58zzD1JoGRHLXs9KgGQ5fPDe68Or92wzwwkuFX4y16ZTrEUbf-C6DOZfDqF5zMd1aTWirHXl-XhotF0_omclXzQZsvPx2-sGvWtWsNn1PollwNcCaY",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/kB9Yv0n4EQn9vWI6VA7wLNqSeV_leOWuLtdtU58zzD1JoGRHLXs9KgGQ5fPDe68Or92wzwwkuFX4y16ZTrEUbf-C6DOZfDqF5zMd1aTWirHXl-XhotF0_omclXzQZsvPx2-sGvWtWsNn1PollwNcCaY",
+   "bytes": 172884,
+   "sha256": "74d3a2ab45df511cbe92aca466f614995d4cdd8490bdcbf7ab345928c144372d"
+  },
+  {
+   "path": "images/step04-inline-00-duFEVoycJ88MlYXXuJP-VIlE.jpg",
+   "step": 4,
+   "step_title": "Removing Header Pins From MP3-TF-16P",
+   "name": "duFEVoycJ88MlYXXuJP-VIlEHGwp5n1wBRpyq-jcxfL_cO8q-1WjEM8qlInJtP2NRPUXpOSCXfSnWG2tfi7pEb1aMAUNxsmnlhOeXNMQpNqhWvvHXkh1kv5w_xVckr157HWPcvhSwFnq90QF0owXngE",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/duFEVoycJ88MlYXXuJP-VIlEHGwp5n1wBRpyq-jcxfL_cO8q-1WjEM8qlInJtP2NRPUXpOSCXfSnWG2tfi7pEb1aMAUNxsmnlhOeXNMQpNqhWvvHXkh1kv5w_xVckr157HWPcvhSwFnq90QF0owXngE",
+   "bytes": 129414,
+   "sha256": "6d4f53ce88dba56755bf02e415d99cd1a79610e761202fad368297141fc02103"
+  },
+  {
+   "path": "images/step05-inline-00-KpPOsTd-BZSu5h1KZzE-gGSd.jpg",
+   "step": 5,
+   "step_title": "Uploading Code to XIAO",
+   "name": "KpPOsTd-BZSu5h1KZzE-gGSd4aqi5Jf4g_smfLQbOXLE2_7X4p6Dl8CrJ5BQXyfqvHTtEvxzxLfQHI400nzesmhjFF3VLZ48dbc0uOEJ-DPMyqJGHvjdAo_eH92WqWkYcH2SUV3ixeEKO2UWO-afeZQ",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/KpPOsTd-BZSu5h1KZzE-gGSd4aqi5Jf4g_smfLQbOXLE2_7X4p6Dl8CrJ5BQXyfqvHTtEvxzxLfQHI400nzesmhjFF3VLZ48dbc0uOEJ-DPMyqJGHvjdAo_eH92WqWkYcH2SUV3ixeEKO2UWO-afeZQ",
+   "bytes": 160888,
+   "sha256": "f39647acbfe6e6f32a5bb619225d309d1a495022e54f893e147045fe2dc9fc9a"
+  },
+  {
+   "path": "images/step06-inline-00-RNJe-zLZZOzr9EXp3TQkvhsR.jpg",
+   "step": 6,
+   "step_title": "Wiring Diagram",
+   "name": "RNJe-zLZZOzr9EXp3TQkvhsRb_e0A5qnuTbiPgAU0NG_xNt-v2ESjSP5bxgTvpLN80gvLV5nVl-14KDOAii310Av_qZyVVAxphhcI3Bz_vlAuo5Dy_gT0fqnKBu5MyFbrxFRqtlj5ulpPbcdE5CvKrA",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/RNJe-zLZZOzr9EXp3TQkvhsRb_e0A5qnuTbiPgAU0NG_xNt-v2ESjSP5bxgTvpLN80gvLV5nVl-14KDOAii310Av_qZyVVAxphhcI3Bz_vlAuo5Dy_gT0fqnKBu5MyFbrxFRqtlj5ulpPbcdE5CvKrA",
+   "bytes": 231522,
+   "sha256": "945ac98a42533540eeb439a295b5da1e74cae56d714dc6bc5eae0b30a9d7563d"
+  },
+  {
+   "path": "images/step07-inline-00-zrCcrbbBsxeAaocXvga_6E_8.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "zrCcrbbBsxeAaocXvga_6E_8Szo5VAPUWTW-lKP5WQ40XpkSMYsFw3GPPWRY7j8DoPhIFVTB6VFkUXmxJ4okowjYzQu2S5oTsh1WVk-1HTIxuT6SUaCbtwtLWlZFQa0UKWD40BSVVBXLZMZ_LFawZjw",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/zrCcrbbBsxeAaocXvga_6E_8Szo5VAPUWTW-lKP5WQ40XpkSMYsFw3GPPWRY7j8DoPhIFVTB6VFkUXmxJ4okowjYzQu2S5oTsh1WVk-1HTIxuT6SUaCbtwtLWlZFQa0UKWD40BSVVBXLZMZ_LFawZjw",
+   "bytes": 175470,
+   "sha256": "f01d7cae82906ce8e8ce36542a6806390e479204d1f6d97cf9786046722d8d5f"
+  },
+  {
+   "path": "images/step07-inline-01-xnmBc95UZiCTudWIBXmicheQ.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "xnmBc95UZiCTudWIBXmicheQesJiDDdXdFlMS4aa3jT9MyAR0RTUwnd357fqGB3sfMHZg8AneutbZLc1fLgGjOnsvWNBobGrImNKNNxqI1dXAf7cQSbqsZzUFR8mdOw1opxbIC71Eu4_YtKunmXIKu8",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/xnmBc95UZiCTudWIBXmicheQesJiDDdXdFlMS4aa3jT9MyAR0RTUwnd357fqGB3sfMHZg8AneutbZLc1fLgGjOnsvWNBobGrImNKNNxqI1dXAf7cQSbqsZzUFR8mdOw1opxbIC71Eu4_YtKunmXIKu8",
+   "bytes": 146666,
+   "sha256": "a7ccaa86cfea9a13ef900087564817e1a01089c95312d7ce44435624823ce481"
+  },
+  {
+   "path": "images/step07-inline-02-6vqXQHWO7YUyA5OFMwYW6OCx.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "6vqXQHWO7YUyA5OFMwYW6OCxPbL7no-NPcr2l-v_TOJ8BrgQ2w5H-2fMjUG-Ijz49U8iAKD9GilMeMXBGghf7Rq3nKSn4qTRhmTagcxr0Sb7Y2Hp7XqZq2T2Ws3YtlBGBeqIhQ69_cqWxdj6Vhjx-OE",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/6vqXQHWO7YUyA5OFMwYW6OCxPbL7no-NPcr2l-v_TOJ8BrgQ2w5H-2fMjUG-Ijz49U8iAKD9GilMeMXBGghf7Rq3nKSn4qTRhmTagcxr0Sb7Y2Hp7XqZq2T2Ws3YtlBGBeqIhQ69_cqWxdj6Vhjx-OE",
+   "bytes": 203014,
+   "sha256": "38dba823720f42d40d66484a017bce81cddafe455fa646723311a7b8b2a6f8d2"
+  },
+  {
+   "path": "images/step07-inline-03-t5NaLyBb_tKnwJD7HBNNf-s_.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "t5NaLyBb_tKnwJD7HBNNf-s_6Qhx2sSTRMLznQJ1os-rbvCyrBAzrJs0LjZFtnvYIMmhFRagLV7MGQPZoIr_M78ep8M30qje_w64zXnRj-JsWiMkztLgjIG880ibBbjKjgPpAPKV-DZ4dStUykbOR68",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/t5NaLyBb_tKnwJD7HBNNf-s_6Qhx2sSTRMLznQJ1os-rbvCyrBAzrJs0LjZFtnvYIMmhFRagLV7MGQPZoIr_M78ep8M30qje_w64zXnRj-JsWiMkztLgjIG880ibBbjKjgPpAPKV-DZ4dStUykbOR68",
+   "bytes": 129180,
+   "sha256": "d582c3540514cf358c35ce01eb2dddd4b505947b7d399748d9375be78479731c"
+  },
+  {
+   "path": "images/step07-inline-04-DeVnONIfuC-rHz67NyNrSeUl.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "DeVnONIfuC-rHz67NyNrSeUllSUOYe_XFH_t8wdQu_w0w1URX9SkUeNfUT-K0tvHUjagCF-Yz3q2hJ8gvwwXih64cBhGSkPAXNYpDmUGJnFFgGk_cXiPnotd2-7LHYOyoajGTkcyjv2LHLQvG9jyUjg",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/DeVnONIfuC-rHz67NyNrSeUllSUOYe_XFH_t8wdQu_w0w1URX9SkUeNfUT-K0tvHUjagCF-Yz3q2hJ8gvwwXih64cBhGSkPAXNYpDmUGJnFFgGk_cXiPnotd2-7LHYOyoajGTkcyjv2LHLQvG9jyUjg",
+   "bytes": 162318,
+   "sha256": "b7d146e69d5f0308b57aefd2a3031ffb7554e7ca24d32f2617e924bc48dd777f"
+  },
+  {
+   "path": "images/step07-inline-05-Sz0pjTs9z8_BMMXRnwAmfA10.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "Sz0pjTs9z8_BMMXRnwAmfA109KMdX8v03nLzK9gQosMKOX6pybJsjKTjFPbjDLTzxx98OcQYmWdGfx_a27EzhOIHZiFX35sNbL5ktcHyCi99OCkBwjLIEH53yYxoK1nGIJJpoPRdIOnhileB1FasdLI",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/Sz0pjTs9z8_BMMXRnwAmfA109KMdX8v03nLzK9gQosMKOX6pybJsjKTjFPbjDLTzxx98OcQYmWdGfx_a27EzhOIHZiFX35sNbL5ktcHyCi99OCkBwjLIEH53yYxoK1nGIJJpoPRdIOnhileB1FasdLI",
+   "bytes": 119926,
+   "sha256": "b664cbc5df7bcf2fac88cd3bdff2c0cc9411df07f4f090a33dfc6e76b4edd7a9"
+  },
+  {
+   "path": "images/step07-inline-06-91nXa8aUKHj0H19QwbSuJ0pN.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "91nXa8aUKHj0H19QwbSuJ0pNSn_LGAqIAhD9Lk_Q2PYT9QuYkrLVmPXjhY_Ruiopj3A5bG7tYoTPSkX5Fa7EW2KeDtl0iB2QfXdCbrukeg7oQwY1kPz6xKQj8h7l7Fe-ypNdd5n0KGskYxfUhPo6Eek",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/91nXa8aUKHj0H19QwbSuJ0pNSn_LGAqIAhD9Lk_Q2PYT9QuYkrLVmPXjhY_Ruiopj3A5bG7tYoTPSkX5Fa7EW2KeDtl0iB2QfXdCbrukeg7oQwY1kPz6xKQj8h7l7Fe-ypNdd5n0KGskYxfUhPo6Eek",
+   "bytes": 1909223,
+   "sha256": "29f478e53cce41e26c4389ecdd17128dab612625082ba4efc8f18fa0b0e85be4"
+  },
+  {
+   "path": "images/step07-inline-07-g6a3i1_S0bqDnWwppsr_ZXtI.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "g6a3i1_S0bqDnWwppsr_ZXtIf33kWn6oU76sv2Wgg92M9giUjmRzCobmNHL6lM-11w1usd1sWhConACLl1wYGV1pMn5MCXfW74MWbJ9dzkS_Yfwa3sI3i2O7DD4b1JOTgItF7DsuXuzJ3u5v270Yj2E",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/g6a3i1_S0bqDnWwppsr_ZXtIf33kWn6oU76sv2Wgg92M9giUjmRzCobmNHL6lM-11w1usd1sWhConACLl1wYGV1pMn5MCXfW74MWbJ9dzkS_Yfwa3sI3i2O7DD4b1JOTgItF7DsuXuzJ3u5v270Yj2E",
+   "bytes": 132879,
+   "sha256": "b6c87e7dfe551422c5a3cf05154dbd3314a61a185644a1fd88833f0413b46ebe"
+  },
+  {
+   "path": "images/step07-inline-08-YxlmvJU049h4zLAR_3gsynW7.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "YxlmvJU049h4zLAR_3gsynW7IhEOSIVQoT_p5bLbHgEt5hrNnl3j5rvp-xrBYUPvVsFvw39VAVF6vVJIhG4wT5KGbUwdC5bSw8vNOvHfTozdG4c5-X-Q4A8m4201EHyCejCf4FMGX5_wevjggMyTMm4",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/YxlmvJU049h4zLAR_3gsynW7IhEOSIVQoT_p5bLbHgEt5hrNnl3j5rvp-xrBYUPvVsFvw39VAVF6vVJIhG4wT5KGbUwdC5bSw8vNOvHfTozdG4c5-X-Q4A8m4201EHyCejCf4FMGX5_wevjggMyTMm4",
+   "bytes": 195036,
+   "sha256": "fd3777ee164ae927d948cf567fd22a8d2a2107504305fdc243e36a4e8c502ba1"
+  },
+  {
+   "path": "images/step07-inline-09-vBMEqKCwFENVdS47Z1qd0S-T.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "vBMEqKCwFENVdS47Z1qd0S-Tb20rk606PpN3pB8MAhBLASLLdkHumYPMMeJmVW6V0IfZUL93PMZug0tVk6efTCImtKrQWs0hIkrna_K49wKw4kDaqxIU91CZsW8hgc5Z0WxITGY-33cBEQKGkQRCRtw",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/vBMEqKCwFENVdS47Z1qd0S-Tb20rk606PpN3pB8MAhBLASLLdkHumYPMMeJmVW6V0IfZUL93PMZug0tVk6efTCImtKrQWs0hIkrna_K49wKw4kDaqxIU91CZsW8hgc5Z0WxITGY-33cBEQKGkQRCRtw",
+   "bytes": 122458,
+   "sha256": "3953106bcc7e799c94a576fe459399768eb74436a866955bb4577bdd3dafe483"
+  },
+  {
+   "path": "images/step07-inline-10-pFHk_J5C1w0EyFT0Ynxdkx0_.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "pFHk_J5C1w0EyFT0Ynxdkx0_5GPnQco7ybRyjcN_5rOMbZbDWOQKjR20i5RTfVN1x-9mJeqkWWEGW4in3Liqx46ZCy73TScWlziu6XcFTtcykwLlmZ8h3P4TvTf1O53QsjDb1qFb-IwMHP00Gwx4044",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/pFHk_J5C1w0EyFT0Ynxdkx0_5GPnQco7ybRyjcN_5rOMbZbDWOQKjR20i5RTfVN1x-9mJeqkWWEGW4in3Liqx46ZCy73TScWlziu6XcFTtcykwLlmZ8h3P4TvTf1O53QsjDb1qFb-IwMHP00Gwx4044",
+   "bytes": 106941,
+   "sha256": "4caace3ecc111fda1b7f346f297fde9438f1fcafbea8e20a49e9c4f56254128b"
+  },
+  {
+   "path": "images/step07-inline-11-SQ3BsW-gb5Nl7eZGVapoCXX2.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "SQ3BsW-gb5Nl7eZGVapoCXX2wt-4aci-CBY3zGuxKykhEY-uNl2r-YKcj5GzuXtVFP_f97O-S7xeFCT3PzzAiGlevqXqjbm96r78PjUFD-21JV6u-b6-0Towq7cAS2o-UioHaNsXt2zerP3_rhhPLX0",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/SQ3BsW-gb5Nl7eZGVapoCXX2wt-4aci-CBY3zGuxKykhEY-uNl2r-YKcj5GzuXtVFP_f97O-S7xeFCT3PzzAiGlevqXqjbm96r78PjUFD-21JV6u-b6-0Towq7cAS2o-UioHaNsXt2zerP3_rhhPLX0",
+   "bytes": 171408,
+   "sha256": "c24965bba9b00ec98a554833bfcc3c4f2b3d06508f98f38f40342c6cf5215d73"
+  },
+  {
+   "path": "images/step07-inline-12-OAghJbNBQR7ntV4QAhdWqLHZ.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "OAghJbNBQR7ntV4QAhdWqLHZMlnzF8GiazT15fzMdNf4kukYzyExcfqI5xd2a6MoX9omgWhAWWo0y4KftivwaF3ygPkWuKXQoNE_6i9h_V3mmuWVZRaZ67hT1_cYizGoWMTFN-QplZYJvRRznuLOVt8",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/OAghJbNBQR7ntV4QAhdWqLHZMlnzF8GiazT15fzMdNf4kukYzyExcfqI5xd2a6MoX9omgWhAWWo0y4KftivwaF3ygPkWuKXQoNE_6i9h_V3mmuWVZRaZ67hT1_cYizGoWMTFN-QplZYJvRRznuLOVt8",
+   "bytes": 132453,
+   "sha256": "b1c5f666d7d7d381354ffe6a867f8c0f42f671151762495c037efe9168bb6fb8"
+  },
+  {
+   "path": "images/step07-inline-13-VdH63RRwI7zNj4H88LX_6x0k.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "VdH63RRwI7zNj4H88LX_6x0kh6Y0_O1PAGo6oC8X18VsFlrW9ScUh2FaqdtKTdzbQNt6FWvMhhB8-TyB6iA70npd-giUAKWVR81Tw29-yJ0ol30wwbJQ4_-SWCGPBhMGualq7C4y9B7YU-H62sTXX8k",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/VdH63RRwI7zNj4H88LX_6x0kh6Y0_O1PAGo6oC8X18VsFlrW9ScUh2FaqdtKTdzbQNt6FWvMhhB8-TyB6iA70npd-giUAKWVR81Tw29-yJ0ol30wwbJQ4_-SWCGPBhMGualq7C4y9B7YU-H62sTXX8k",
+   "bytes": 166941,
+   "sha256": "268d2f04bffa2558acb3e637cc0e9958ae58bdc51ba9fab40926c56ce04b27d5"
+  },
+  {
+   "path": "images/step07-inline-14-xzExDGAz73sBD9kYmscFTSLp.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "xzExDGAz73sBD9kYmscFTSLpsX-MqPnPFr75NH6kWNc7uNcv5RBelAFDHgoLRE9PcXH0QX3L5iPzwBd-GGNNLeejxubxa85YtUcR8Jp16yd-pCGPK_d9MAFn1IvM4FWKYJqcMl_Bq43_w7KtES228E4",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/xzExDGAz73sBD9kYmscFTSLpsX-MqPnPFr75NH6kWNc7uNcv5RBelAFDHgoLRE9PcXH0QX3L5iPzwBd-GGNNLeejxubxa85YtUcR8Jp16yd-pCGPK_d9MAFn1IvM4FWKYJqcMl_Bq43_w7KtES228E4",
+   "bytes": 133458,
+   "sha256": "c3177e164c919739f930bcdebe295563b8a8d48ad181df0eed22eb02598fbe36"
+  },
+  {
+   "path": "images/step07-inline-15-jHm3nGRKoynmNKp4wwBjUA7V.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "jHm3nGRKoynmNKp4wwBjUA7V1MNmkdGYZrH91Tp4aBigtpZ96jaWQA4i6AIP1MVu8LqSxuv0TM5-5n40jX6Fdt6Ho-QBii3Vmi67XXTZaYQ-4oSYvxo9vHLyOJOWPqBXPvEw51GO9SA_5BjPStV0H4E",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/jHm3nGRKoynmNKp4wwBjUA7V1MNmkdGYZrH91Tp4aBigtpZ96jaWQA4i6AIP1MVu8LqSxuv0TM5-5n40jX6Fdt6Ho-QBii3Vmi67XXTZaYQ-4oSYvxo9vHLyOJOWPqBXPvEw51GO9SA_5BjPStV0H4E",
+   "bytes": 187301,
+   "sha256": "0c3cc2675dc8bb0e79609f890f6d98fdaec45c61423562b05f7042a4dfe8f7bb"
+  },
+  {
+   "path": "images/step07-inline-16-aDC7F7ptFYXGTHKdhUTFW4Fz.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "aDC7F7ptFYXGTHKdhUTFW4FzaEFwM02ymOaC5SdYJMcWRWwz-K5vEzbRHnAmqKR4J0y75RvdFP1lHTaGf31FpEcYGayObNISnw590ySimkcsVvkvRbiFrMru2yQTvgF2ASvJd5w1Q6NM_t05kWoih4k",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/aDC7F7ptFYXGTHKdhUTFW4FzaEFwM02ymOaC5SdYJMcWRWwz-K5vEzbRHnAmqKR4J0y75RvdFP1lHTaGf31FpEcYGayObNISnw590ySimkcsVvkvRbiFrMru2yQTvgF2ASvJd5w1Q6NM_t05kWoih4k",
+   "bytes": 168618,
+   "sha256": "1a880f3cfe17a4400c69e26042d98c898c5ca0e144f368aa9ec68d984879d84b"
+  },
+  {
+   "path": "images/step07-inline-17-4Fayu0lKWfCi_vHHQHLDf8r4.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "4Fayu0lKWfCi_vHHQHLDf8r4w3HmvGgXhs0vzC2xatCoo3dXbDF7txaMFQWtidQrFG0gR9H-1BliPaFdEgIeW6HW8y52u-PPGr87nySFxEcFhS6TaUGA-cvHomLWemM8y_sJbHID47-H_KKsxSyN33E",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/4Fayu0lKWfCi_vHHQHLDf8r4w3HmvGgXhs0vzC2xatCoo3dXbDF7txaMFQWtidQrFG0gR9H-1BliPaFdEgIeW6HW8y52u-PPGr87nySFxEcFhS6TaUGA-cvHomLWemM8y_sJbHID47-H_KKsxSyN33E",
+   "bytes": 234784,
+   "sha256": "9a13091e0ae16322e6296a54a05172be7f3977720c767d6252c4c55d8ea99a83"
+  },
+  {
+   "path": "images/step07-inline-18-_6wcjth2UzEWagSJ-_-jmqQI.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "_6wcjth2UzEWagSJ-_-jmqQInD-bgbmiN3iK150FomqXrbka9aPb93UavHkFRptM82r8t9T4rjuYhIGO0D6hTA8rOcdmB7EvR8KVV_YsPJ4gFItwV-bMEKyBogWmLW9FSHNS2K17I17vxY5iVCCwyHo",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/_6wcjth2UzEWagSJ-_-jmqQInD-bgbmiN3iK150FomqXrbka9aPb93UavHkFRptM82r8t9T4rjuYhIGO0D6hTA8rOcdmB7EvR8KVV_YsPJ4gFItwV-bMEKyBogWmLW9FSHNS2K17I17vxY5iVCCwyHo",
+   "bytes": 190303,
+   "sha256": "54930a6b7b9da9aa0773a6318f74e85a2b8bd4effa1595515c6233f26a5855d3"
+  },
+  {
+   "path": "images/step07-inline-19-GtWTkHGhtV278w9uP3AYxwcb.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "GtWTkHGhtV278w9uP3AYxwcbY085VFEBGfVdGi77DHYtwDA60L9ZmbpH6WXDOyMXePhzXbXzQEn7e0jcJvYqT0XZ8m__o5h4rR0LTM4E2F53lE-NDQbrYD-TdJQTATnmuU6Gat_rLviS4o4TawCiCrA",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/GtWTkHGhtV278w9uP3AYxwcbY085VFEBGfVdGi77DHYtwDA60L9ZmbpH6WXDOyMXePhzXbXzQEn7e0jcJvYqT0XZ8m__o5h4rR0LTM4E2F53lE-NDQbrYD-TdJQTATnmuU6Gat_rLviS4o4TawCiCrA",
+   "bytes": 89829,
+   "sha256": "fa0bed81c4f6b9e4d5f5d1a02de246b5e07cb966639e0b9cac233986c53e9ff2"
+  },
+  {
+   "path": "images/step07-inline-20-8YE6Yu4UInI8oGbxdLo1FeZK.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "8YE6Yu4UInI8oGbxdLo1FeZKFCJzRxNeGH7_U4BdgNitsV9_-_8RlpaIs2AqvpPrfnNh-i9GdiJ1RXYvSQx7_7LVk7QWhEtISSh2lAvpcOBXSzFcbQ4eE9m27aT5YLmTuqU6SfdpQe4hRUOk8duebTY",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/8YE6Yu4UInI8oGbxdLo1FeZKFCJzRxNeGH7_U4BdgNitsV9_-_8RlpaIs2AqvpPrfnNh-i9GdiJ1RXYvSQx7_7LVk7QWhEtISSh2lAvpcOBXSzFcbQ4eE9m27aT5YLmTuqU6SfdpQe4hRUOk8duebTY",
+   "bytes": 114042,
+   "sha256": "e83088b71e3f18959380bc6ebd5179b94c1cc6bca684b097a285b40caf11a65a"
+  },
+  {
+   "path": "images/step07-inline-21-Ekhd8VeNvkhjJ4VDRvM6_7sc.jpg",
+   "step": 7,
+   "step_title": "Speaker Unit Assembly",
+   "name": "Ekhd8VeNvkhjJ4VDRvM6_7scwKut1X8NyEdgvTlatzDPtUYePwdoJiZgYhKqhgW5ZdBoRpCF00YhczSSwtpnc9uRj9Gk8eadwjwmBd1ydxVF-HvsBw70fLfixlClAEsFwoVf_ut-Eau-YdMjydsOlNc",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/Ekhd8VeNvkhjJ4VDRvM6_7scwKut1X8NyEdgvTlatzDPtUYePwdoJiZgYhKqhgW5ZdBoRpCF00YhczSSwtpnc9uRj9Gk8eadwjwmBd1ydxVF-HvsBw70fLfixlClAEsFwoVf_ut-Eau-YdMjydsOlNc",
+   "bytes": 90159,
+   "sha256": "1e852f4cf8d61d8163eb84308cd837843d50d87f56809f72d3cfe58ede998dff"
+  },
+  {
+   "path": "images/step08-inline-00-TyuYZw7RmZtEdPswIrxk7rEJ.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "TyuYZw7RmZtEdPswIrxk7rEJ4J7d12MQFu1PLHT0oSBVbj4gTvGCHJN5ByWEUJvTZR-pxC3DmNOwhrofJHRYnOJhCSaDW-o07zlJUvIrNaoVkbHjutBnytDosIuU5ZpjNkbxArhKYKmg8v2kz1nPDdQ",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/TyuYZw7RmZtEdPswIrxk7rEJ4J7d12MQFu1PLHT0oSBVbj4gTvGCHJN5ByWEUJvTZR-pxC3DmNOwhrofJHRYnOJhCSaDW-o07zlJUvIrNaoVkbHjutBnytDosIuU5ZpjNkbxArhKYKmg8v2kz1nPDdQ",
+   "bytes": 133661,
+   "sha256": "5373f31289fe6ba3297403ec67feebb09f2cf07d9b9c4ef336b61a7123df11e9"
+  },
+  {
+   "path": "images/step08-inline-01-pSfH2fJVDa1_YIgo5lh9X-Jl.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "pSfH2fJVDa1_YIgo5lh9X-JlaQpxvpHNoJM8byKCUK0TRMp-7_jSozJCxENx2VvYE8uJ1h8xFxtzsICTBEbEsWK3pF0o2n8Aoe4lcs3CVEu-MDZvIGRUHhT9fHrrt_KaaP5RSmRJG0yytx8-E5whotE",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/pSfH2fJVDa1_YIgo5lh9X-JlaQpxvpHNoJM8byKCUK0TRMp-7_jSozJCxENx2VvYE8uJ1h8xFxtzsICTBEbEsWK3pF0o2n8Aoe4lcs3CVEu-MDZvIGRUHhT9fHrrt_KaaP5RSmRJG0yytx8-E5whotE",
+   "bytes": 137422,
+   "sha256": "60b02b742717e94ed1abbaf09da7b02b017e08a410dcdb985fef3ac457dac63e"
+  },
+  {
+   "path": "images/step08-inline-02-owHrHmJzKgdRihBrvATK-XlZ.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "owHrHmJzKgdRihBrvATK-XlZrUSk3acITn0nA_Okd9Ubex9WeFVWLH0a9w6_PWVn_y4TJdcyv9vFZfyrPtn5Qd6bwFVHm_EpW1iy4ww2Sm0fC37aopdoT-CqW8SaFuZ6STS5fNckpizPPYnDOaktjyc",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/owHrHmJzKgdRihBrvATK-XlZrUSk3acITn0nA_Okd9Ubex9WeFVWLH0a9w6_PWVn_y4TJdcyv9vFZfyrPtn5Qd6bwFVHm_EpW1iy4ww2Sm0fC37aopdoT-CqW8SaFuZ6STS5fNckpizPPYnDOaktjyc",
+   "bytes": 169731,
+   "sha256": "1bc67157ce07357f5b538f7fad88e0a8ba191a2459746402419760ac1e42240f"
+  },
+  {
+   "path": "images/step08-inline-03-bYY7_yS-8mf6MeoyVcMzj095.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "bYY7_yS-8mf6MeoyVcMzj095garPXedUXOBIXj7mSUCEzP1TDop2bBc1F60Hqps_Fu4lCPxbt0MxkHUh5XkhCgR2BUBL88s9fY2pKa5TDBdJgB0UWHKr-0TwZN1YSWAjaXq7nsD3rQLpoR5tQHQyGC0",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/bYY7_yS-8mf6MeoyVcMzj095garPXedUXOBIXj7mSUCEzP1TDop2bBc1F60Hqps_Fu4lCPxbt0MxkHUh5XkhCgR2BUBL88s9fY2pKa5TDBdJgB0UWHKr-0TwZN1YSWAjaXq7nsD3rQLpoR5tQHQyGC0",
+   "bytes": 142935,
+   "sha256": "c4898f8a032e9f5d6647051a57178b383e7d000014932fd58f6a06fcedef7a00"
+  },
+  {
+   "path": "images/step08-inline-04-W_JsD4HslwmoXHl08RWhEnkG.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "W_JsD4HslwmoXHl08RWhEnkGhCEHErOBO4kFu3eQnaio8fQMLownOplgbIrBRhytDWaJZuaSdVlBOrkQPA7-mDl3Q37PgyQ0fmTELVjXk4zodW343MGdSu4Lhgvjqbbn-Hajs4n8-_idCo94Z96Oj9E",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/W_JsD4HslwmoXHl08RWhEnkGhCEHErOBO4kFu3eQnaio8fQMLownOplgbIrBRhytDWaJZuaSdVlBOrkQPA7-mDl3Q37PgyQ0fmTELVjXk4zodW343MGdSu4Lhgvjqbbn-Hajs4n8-_idCo94Z96Oj9E",
+   "bytes": 168959,
+   "sha256": "31b6c07272fb49588bf3fcae8d054e6782d42168ae17304e82dd15ef979d25d3"
+  },
+  {
+   "path": "images/step08-inline-05-quszgH9DIGsLfo9EWRqd2rJP.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "quszgH9DIGsLfo9EWRqd2rJPgGfJxVsJ2fVBF5T5dR_iLp4cNd4yRDggRcCcfjlo0gQn0haFSZz01Tkfwrg9z-pzL9o_dIEXyZpx9r05uVeVDt_npXpLIt88Ux5KAD5EYrj7p0qh__tNo-ulCggV-No",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/quszgH9DIGsLfo9EWRqd2rJPgGfJxVsJ2fVBF5T5dR_iLp4cNd4yRDggRcCcfjlo0gQn0haFSZz01Tkfwrg9z-pzL9o_dIEXyZpx9r05uVeVDt_npXpLIt88Ux5KAD5EYrj7p0qh__tNo-ulCggV-No",
+   "bytes": 130866,
+   "sha256": "651b9e474bf317065c95db459c5ca83534a2d80082cf36ef9919f79628b02e95"
+  },
+  {
+   "path": "images/step08-inline-06-BNVvK5Y9esLxnrcLmx55RPb0.jpg",
+   "step": 8,
+   "step_title": "Button Pad Assembly",
+   "name": "BNVvK5Y9esLxnrcLmx55RPb0LqZGmacB4MPLmhbV8eNBzQE5cweDjrT2hQkOb3QTeh2XAcF-dQE9qUnL_lP4TCwJINDedo8AL34blLLje4YJL9XzHAIlr2MaB38BifSLb3m4-XAgaZ6kwuQxKTV-8ZQ",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/BNVvK5Y9esLxnrcLmx55RPb0LqZGmacB4MPLmhbV8eNBzQE5cweDjrT2hQkOb3QTeh2XAcF-dQE9qUnL_lP4TCwJINDedo8AL34blLLje4YJL9XzHAIlr2MaB38BifSLb3m4-XAgaZ6kwuQxKTV-8ZQ",
+   "bytes": 126638,
+   "sha256": "07612a87f8b10e6840e25e42a605807aaafe39416f3303debed15c6868009727"
+  },
+  {
+   "path": "images/step09-inline-00-de2U_B5wWHVxXlNmoEwhQ7E8.jpg",
+   "step": 9,
+   "step_title": "How to Program the Sounds",
+   "name": "de2U_B5wWHVxXlNmoEwhQ7E8rO37dIkNq0j07dM9IiPiVb_i4ak4Sw1_zjElcM4x3wgWcydrqY_LzerSYbVM2-lb9iEADzml5N-BTbTE5scI-yZu6pb42CxcmcLt2KrSnIQhYklHmetXOvtxchUAYdM",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/de2U_B5wWHVxXlNmoEwhQ7E8rO37dIkNq0j07dM9IiPiVb_i4ak4Sw1_zjElcM4x3wgWcydrqY_LzerSYbVM2-lb9iEADzml5N-BTbTE5scI-yZu6pb42CxcmcLt2KrSnIQhYklHmetXOvtxchUAYdM",
+   "bytes": 29685,
+   "sha256": "b728dabdb3dd426bb673093eec5bb03d752d283d349513eec07127bd8954c2f5"
+  },
+  {
+   "path": "images/step09-inline-01-p1Nj3f5j7GkLuxs5lzkdj1Fz.jpg",
+   "step": 9,
+   "step_title": "How to Program the Sounds",
+   "name": "p1Nj3f5j7GkLuxs5lzkdj1Fzz2JEd450bmHGh45L7E0md1iIJTbJA-FENUDFZWX1d_0nUuvD74CotMwTBOMng7jVxnwhnz1Iop92IIOIGhlnsD6AgpCflogGPcSldcZyzlCuJy1FUYiBdqkW2-g7TqE",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/p1Nj3f5j7GkLuxs5lzkdj1Fzz2JEd450bmHGh45L7E0md1iIJTbJA-FENUDFZWX1d_0nUuvD74CotMwTBOMng7jVxnwhnz1Iop92IIOIGhlnsD6AgpCflogGPcSldcZyzlCuJy1FUYiBdqkW2-g7TqE",
+   "bytes": 40241,
+   "sha256": "a855853ead4e71fbf3ca5d7d1f46d6164543476188a3f341c01b2b3af352462c"
+  },
+  {
+   "path": "images/step09-inline-02-7Jad_OyBu33ObRPUu5LAED28.jpg",
+   "step": 9,
+   "step_title": "How to Program the Sounds",
+   "name": "7Jad_OyBu33ObRPUu5LAED28Anx5bhvQkNMsEWSo3sXDNuM3qzP5BmVrodCMxeGvaGMW2iu_B0K5nyGGNfrNMtSsGBM5wFcbdIqF1-TE17JvtTmI6FZZXzQ3p-3BNk5LGL0I7hfr9sxY9GYc2D-KD3A",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/7Jad_OyBu33ObRPUu5LAED28Anx5bhvQkNMsEWSo3sXDNuM3qzP5BmVrodCMxeGvaGMW2iu_B0K5nyGGNfrNMtSsGBM5wFcbdIqF1-TE17JvtTmI6FZZXzQ3p-3BNk5LGL0I7hfr9sxY9GYc2D-KD3A",
+   "bytes": 112690,
+   "sha256": "1d4aae031fc6abd62502e0d3c297a4441064ed4f94f794beea445432140ba0d1"
+  },
+  {
+   "path": "images/step11-inline-00-tHKTGwybvYewWyWb6xgEGfGB.jpg",
+   "step": 11,
+   "step_title": "Final Thoughts",
+   "name": "tHKTGwybvYewWyWb6xgEGfGBbjFIE2vKfrLKFbuSMLtgX9EzE5CrYNn693aC8bNuQVcGvmKXqyLWK7yhVgCbTu0dLurs0zn-fkr9k35LwfIU0GS-8SHHqcDSyaLZ5iB1hQjM3W-EmM0w0K_fW1y8nKQ",
+   "image": true,
+   "inline": true,
+   "download_url": "https://lh7-us.googleusercontent.com/tHKTGwybvYewWyWb6xgEGfGBbjFIE2vKfrLKFbuSMLtgX9EzE5CrYNn693aC8bNuQVcGvmKXqyLWK7yhVgCbTu0dLurs0zn-fkr9k35LwfIU0GS-8SHHqcDSyaLZ5iB1hQjM3W-EmM0w0K_fW1y8nKQ",
+   "bytes": 77059,
+   "sha256": "47f92a1739ad608129a80fa26f55cee40b9448b1a1519d2317635aefe7427654"
+  }
+ ],
+ "not_mirrored": [
+  {
+   "step": 0,
+   "url": "https://lh7-us.googleusercontent.com/SR6D7685oLxi8pUBcTAZoJFq1pV47fsoq72J-YINUaDfFeC83zTZAL3ZGLWvcszawSoyL6QuyDqll12k__YncydFulLoWu92lLdpl6iMWxZxdQPdX9NcLcbPo1g_r7nOjfKUcRghZhy6jnaL-HeHtMU",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 3,
+   "url": "https://lh7-us.googleusercontent.com/kB9Yv0n4EQn9vWI6VA7wLNqSeV_leOWuLtdtU58zzD1JoGRHLXs9KgGQ5fPDe68Or92wzwwkuFX4y16ZTrEUbf-C6DOZfDqF5zMd1aTWirHXl-XhotF0_omclXzQZsvPx2-sGvWtWsNn1PollwNcCaY",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 4,
+   "url": "https://lh7-us.googleusercontent.com/duFEVoycJ88MlYXXuJP-VIlEHGwp5n1wBRpyq-jcxfL_cO8q-1WjEM8qlInJtP2NRPUXpOSCXfSnWG2tfi7pEb1aMAUNxsmnlhOeXNMQpNqhWvvHXkh1kv5w_xVckr157HWPcvhSwFnq90QF0owXngE",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 5,
+   "url": "https://lh7-us.googleusercontent.com/KpPOsTd-BZSu5h1KZzE-gGSd4aqi5Jf4g_smfLQbOXLE2_7X4p6Dl8CrJ5BQXyfqvHTtEvxzxLfQHI400nzesmhjFF3VLZ48dbc0uOEJ-DPMyqJGHvjdAo_eH92WqWkYcH2SUV3ixeEKO2UWO-afeZQ",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 6,
+   "url": "https://lh7-us.googleusercontent.com/RNJe-zLZZOzr9EXp3TQkvhsRb_e0A5qnuTbiPgAU0NG_xNt-v2ESjSP5bxgTvpLN80gvLV5nVl-14KDOAii310Av_qZyVVAxphhcI3Bz_vlAuo5Dy_gT0fqnKBu5MyFbrxFRqtlj5ulpPbcdE5CvKrA",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/zrCcrbbBsxeAaocXvga_6E_8Szo5VAPUWTW-lKP5WQ40XpkSMYsFw3GPPWRY7j8DoPhIFVTB6VFkUXmxJ4okowjYzQu2S5oTsh1WVk-1HTIxuT6SUaCbtwtLWlZFQa0UKWD40BSVVBXLZMZ_LFawZjw",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/xnmBc95UZiCTudWIBXmicheQesJiDDdXdFlMS4aa3jT9MyAR0RTUwnd357fqGB3sfMHZg8AneutbZLc1fLgGjOnsvWNBobGrImNKNNxqI1dXAf7cQSbqsZzUFR8mdOw1opxbIC71Eu4_YtKunmXIKu8",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/6vqXQHWO7YUyA5OFMwYW6OCxPbL7no-NPcr2l-v_TOJ8BrgQ2w5H-2fMjUG-Ijz49U8iAKD9GilMeMXBGghf7Rq3nKSn4qTRhmTagcxr0Sb7Y2Hp7XqZq2T2Ws3YtlBGBeqIhQ69_cqWxdj6Vhjx-OE",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/t5NaLyBb_tKnwJD7HBNNf-s_6Qhx2sSTRMLznQJ1os-rbvCyrBAzrJs0LjZFtnvYIMmhFRagLV7MGQPZoIr_M78ep8M30qje_w64zXnRj-JsWiMkztLgjIG880ibBbjKjgPpAPKV-DZ4dStUykbOR68",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/DeVnONIfuC-rHz67NyNrSeUllSUOYe_XFH_t8wdQu_w0w1URX9SkUeNfUT-K0tvHUjagCF-Yz3q2hJ8gvwwXih64cBhGSkPAXNYpDmUGJnFFgGk_cXiPnotd2-7LHYOyoajGTkcyjv2LHLQvG9jyUjg",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/Sz0pjTs9z8_BMMXRnwAmfA109KMdX8v03nLzK9gQosMKOX6pybJsjKTjFPbjDLTzxx98OcQYmWdGfx_a27EzhOIHZiFX35sNbL5ktcHyCi99OCkBwjLIEH53yYxoK1nGIJJpoPRdIOnhileB1FasdLI",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/91nXa8aUKHj0H19QwbSuJ0pNSn_LGAqIAhD9Lk_Q2PYT9QuYkrLVmPXjhY_Ruiopj3A5bG7tYoTPSkX5Fa7EW2KeDtl0iB2QfXdCbrukeg7oQwY1kPz6xKQj8h7l7Fe-ypNdd5n0KGskYxfUhPo6Eek",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/g6a3i1_S0bqDnWwppsr_ZXtIf33kWn6oU76sv2Wgg92M9giUjmRzCobmNHL6lM-11w1usd1sWhConACLl1wYGV1pMn5MCXfW74MWbJ9dzkS_Yfwa3sI3i2O7DD4b1JOTgItF7DsuXuzJ3u5v270Yj2E",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/YxlmvJU049h4zLAR_3gsynW7IhEOSIVQoT_p5bLbHgEt5hrNnl3j5rvp-xrBYUPvVsFvw39VAVF6vVJIhG4wT5KGbUwdC5bSw8vNOvHfTozdG4c5-X-Q4A8m4201EHyCejCf4FMGX5_wevjggMyTMm4",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/vBMEqKCwFENVdS47Z1qd0S-Tb20rk606PpN3pB8MAhBLASLLdkHumYPMMeJmVW6V0IfZUL93PMZug0tVk6efTCImtKrQWs0hIkrna_K49wKw4kDaqxIU91CZsW8hgc5Z0WxITGY-33cBEQKGkQRCRtw",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/pFHk_J5C1w0EyFT0Ynxdkx0_5GPnQco7ybRyjcN_5rOMbZbDWOQKjR20i5RTfVN1x-9mJeqkWWEGW4in3Liqx46ZCy73TScWlziu6XcFTtcykwLlmZ8h3P4TvTf1O53QsjDb1qFb-IwMHP00Gwx4044",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/SQ3BsW-gb5Nl7eZGVapoCXX2wt-4aci-CBY3zGuxKykhEY-uNl2r-YKcj5GzuXtVFP_f97O-S7xeFCT3PzzAiGlevqXqjbm96r78PjUFD-21JV6u-b6-0Towq7cAS2o-UioHaNsXt2zerP3_rhhPLX0",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/OAghJbNBQR7ntV4QAhdWqLHZMlnzF8GiazT15fzMdNf4kukYzyExcfqI5xd2a6MoX9omgWhAWWo0y4KftivwaF3ygPkWuKXQoNE_6i9h_V3mmuWVZRaZ67hT1_cYizGoWMTFN-QplZYJvRRznuLOVt8",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/VdH63RRwI7zNj4H88LX_6x0kh6Y0_O1PAGo6oC8X18VsFlrW9ScUh2FaqdtKTdzbQNt6FWvMhhB8-TyB6iA70npd-giUAKWVR81Tw29-yJ0ol30wwbJQ4_-SWCGPBhMGualq7C4y9B7YU-H62sTXX8k",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/xzExDGAz73sBD9kYmscFTSLpsX-MqPnPFr75NH6kWNc7uNcv5RBelAFDHgoLRE9PcXH0QX3L5iPzwBd-GGNNLeejxubxa85YtUcR8Jp16yd-pCGPK_d9MAFn1IvM4FWKYJqcMl_Bq43_w7KtES228E4",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/jHm3nGRKoynmNKp4wwBjUA7V1MNmkdGYZrH91Tp4aBigtpZ96jaWQA4i6AIP1MVu8LqSxuv0TM5-5n40jX6Fdt6Ho-QBii3Vmi67XXTZaYQ-4oSYvxo9vHLyOJOWPqBXPvEw51GO9SA_5BjPStV0H4E",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/aDC7F7ptFYXGTHKdhUTFW4FzaEFwM02ymOaC5SdYJMcWRWwz-K5vEzbRHnAmqKR4J0y75RvdFP1lHTaGf31FpEcYGayObNISnw590ySimkcsVvkvRbiFrMru2yQTvgF2ASvJd5w1Q6NM_t05kWoih4k",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/4Fayu0lKWfCi_vHHQHLDf8r4w3HmvGgXhs0vzC2xatCoo3dXbDF7txaMFQWtidQrFG0gR9H-1BliPaFdEgIeW6HW8y52u-PPGr87nySFxEcFhS6TaUGA-cvHomLWemM8y_sJbHID47-H_KKsxSyN33E",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/_6wcjth2UzEWagSJ-_-jmqQInD-bgbmiN3iK150FomqXrbka9aPb93UavHkFRptM82r8t9T4rjuYhIGO0D6hTA8rOcdmB7EvR8KVV_YsPJ4gFItwV-bMEKyBogWmLW9FSHNS2K17I17vxY5iVCCwyHo",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/GtWTkHGhtV278w9uP3AYxwcbY085VFEBGfVdGi77DHYtwDA60L9ZmbpH6WXDOyMXePhzXbXzQEn7e0jcJvYqT0XZ8m__o5h4rR0LTM4E2F53lE-NDQbrYD-TdJQTATnmuU6Gat_rLviS4o4TawCiCrA",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/8YE6Yu4UInI8oGbxdLo1FeZKFCJzRxNeGH7_U4BdgNitsV9_-_8RlpaIs2AqvpPrfnNh-i9GdiJ1RXYvSQx7_7LVk7QWhEtISSh2lAvpcOBXSzFcbQ4eE9m27aT5YLmTuqU6SfdpQe4hRUOk8duebTY",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 7,
+   "url": "https://lh7-us.googleusercontent.com/Ekhd8VeNvkhjJ4VDRvM6_7scwKut1X8NyEdgvTlatzDPtUYePwdoJiZgYhKqhgW5ZdBoRpCF00YhczSSwtpnc9uRj9Gk8eadwjwmBd1ydxVF-HvsBw70fLfixlClAEsFwoVf_ut-Eau-YdMjydsOlNc",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/TyuYZw7RmZtEdPswIrxk7rEJ4J7d12MQFu1PLHT0oSBVbj4gTvGCHJN5ByWEUJvTZR-pxC3DmNOwhrofJHRYnOJhCSaDW-o07zlJUvIrNaoVkbHjutBnytDosIuU5ZpjNkbxArhKYKmg8v2kz1nPDdQ",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/pSfH2fJVDa1_YIgo5lh9X-JlaQpxvpHNoJM8byKCUK0TRMp-7_jSozJCxENx2VvYE8uJ1h8xFxtzsICTBEbEsWK3pF0o2n8Aoe4lcs3CVEu-MDZvIGRUHhT9fHrrt_KaaP5RSmRJG0yytx8-E5whotE",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/owHrHmJzKgdRihBrvATK-XlZrUSk3acITn0nA_Okd9Ubex9WeFVWLH0a9w6_PWVn_y4TJdcyv9vFZfyrPtn5Qd6bwFVHm_EpW1iy4ww2Sm0fC37aopdoT-CqW8SaFuZ6STS5fNckpizPPYnDOaktjyc",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/bYY7_yS-8mf6MeoyVcMzj095garPXedUXOBIXj7mSUCEzP1TDop2bBc1F60Hqps_Fu4lCPxbt0MxkHUh5XkhCgR2BUBL88s9fY2pKa5TDBdJgB0UWHKr-0TwZN1YSWAjaXq7nsD3rQLpoR5tQHQyGC0",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/W_JsD4HslwmoXHl08RWhEnkGhCEHErOBO4kFu3eQnaio8fQMLownOplgbIrBRhytDWaJZuaSdVlBOrkQPA7-mDl3Q37PgyQ0fmTELVjXk4zodW343MGdSu4Lhgvjqbbn-Hajs4n8-_idCo94Z96Oj9E",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/quszgH9DIGsLfo9EWRqd2rJPgGfJxVsJ2fVBF5T5dR_iLp4cNd4yRDggRcCcfjlo0gQn0haFSZz01Tkfwrg9z-pzL9o_dIEXyZpx9r05uVeVDt_npXpLIt88Ux5KAD5EYrj7p0qh__tNo-ulCggV-No",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 8,
+   "url": "https://lh7-us.googleusercontent.com/BNVvK5Y9esLxnrcLmx55RPb0LqZGmacB4MPLmhbV8eNBzQE5cweDjrT2hQkOb3QTeh2XAcF-dQE9qUnL_lP4TCwJINDedo8AL34blLLje4YJL9XzHAIlr2MaB38BifSLb3m4-XAgaZ6kwuQxKTV-8ZQ",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 9,
+   "url": "https://lh7-us.googleusercontent.com/de2U_B5wWHVxXlNmoEwhQ7E8rO37dIkNq0j07dM9IiPiVb_i4ak4Sw1_zjElcM4x3wgWcydrqY_LzerSYbVM2-lb9iEADzml5N-BTbTE5scI-yZu6pb42CxcmcLt2KrSnIQhYklHmetXOvtxchUAYdM",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 9,
+   "url": "https://lh7-us.googleusercontent.com/p1Nj3f5j7GkLuxs5lzkdj1Fzz2JEd450bmHGh45L7E0md1iIJTbJA-FENUDFZWX1d_0nUuvD74CotMwTBOMng7jVxnwhnz1Iop92IIOIGhlnsD6AgpCflogGPcSldcZyzlCuJy1FUYiBdqkW2-g7TqE",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 9,
+   "url": "https://lh7-us.googleusercontent.com/7Jad_OyBu33ObRPUu5LAED28Anx5bhvQkNMsEWSo3sXDNuM3qzP5BmVrodCMxeGvaGMW2iu_B0K5nyGGNfrNMtSsGBM5wFcbdIqF1-TE17JvtTmI6FZZXzQ3p-3BNk5LGL0I7hfr9sxY9GYc2D-KD3A",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 11,
+   "url": "https://lh7-us.googleusercontent.com/tHKTGwybvYewWyWb6xgEGfGBbjFIE2vKfrLKFbuSMLtgX9EzE5CrYNn693aC8bNuQVcGvmKXqyLWK7yhVgCbTu0dLurs0zn-fkr9k35LwfIU0GS-8SHHqcDSyaLZ5iB1hQjM3W-EmM0w0K_fW1y8nKQ",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 11,
+   "url": "https://hackster.imgix.net/uploads/attachments/1919014/0_lhgow3tb_mfdalbf_sdw6xaar5G.png?auto=compress%2Cformat&w=740&h=555&fit=max",
+   "why": "inline non-instructables image"
+  },
+  {
+   "step": 11,
+   "url": "https://hackster.imgix.net/uploads/attachments/1919014/0_lhgow3tb_mfdalbf_sdw6xaar5G.png?auto=compress%2Cformat&w=740&h=555&fit=max",
+   "why": "inline non-instructables image"
+  }
+ ],
+ "derived_files": [
+  {
+   "path": "code-from-step-05/digital-bicycle-horn.ino",
+   "sha256": "ac2921ef4d6bdbd8725e4e0103b405f4a6efc4da1f74339abd1bc3ad0ae75f8c",
+   "from": "steps[5].body (article step 5) inline code + header comment"
+  }
+ ]
+}
