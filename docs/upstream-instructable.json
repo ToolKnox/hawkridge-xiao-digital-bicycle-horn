@@ -1,0 +1,574 @@
+{
+    "favorites": 157,
+    "featureFlag": true,
+    "keywords": [
+        "SPEAKER",
+        "DIY",
+        "BICYCLE",
+        "Fusion360",
+        "fusion360"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "heyshai",
+    "urlString": "Digital-Bicycle-Horn-With-Customizable-Sound",
+    "downloadUrl": "https://content.instructables.com/FW3/5VK8/LQ0XCTUG/FW35VK8LQ0XCTUG.jpg",
+    "publishDate": "2023-12-11 22:41:34.0",
+    "usesAutodeskSoftware": true,
+    "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/",
+    "title": "Digital Bicycle Horn With Customizable Sound",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": [
+        "internal",
+        "fusion360"
+    ],
+    "supplies": "<p>components<\/p><ol><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.co.uk/itm/203056419698\" rel=\"nofollow noopener noreferrer\">2 inch 4 ohm 3w sp eaker <\/a><\/strong><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/201430301369\" rel=\"nofollow noopener noreferrer\">Mini slide switch.<\/a><\/strong><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/175577442766\" rel=\"nofollow noopener noreferrer\">3.7v 1200mah battery <\/a><\/strong><em> (all batteries blow 30mm*48mm is supported in this design)<\/em><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/155215903367\" rel=\"nofollow noopener noreferrer\">Red Rectangle flat LED 5*2mm<\/a><\/strong><em> (find the diffused LED on the drop-down menu)<\/em><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/155215903367\" rel=\"nofollow noopener noreferrer\">Blue Rectangle flat LED 5*2mm<\/a><\/strong> <em>(find the diffused LED on the drop-down menu)<\/em><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/284070573239\" rel=\"nofollow noopener noreferrer\">TP 4056 battery charger USB C<\/a><\/strong><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/383731751394\" rel=\"nofollow noopener noreferrer\">DC-DC Step-Up Converter MT3608 <\/a><\/strong><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/204544235486\" rel=\"nofollow noopener noreferrer\">MP3-TF-16P<\/a> <\/strong><em>(DFPlayer Mini)(always comes with header pin pre-soldered so remove header pins)<\/em><\/li><li data-list=\"bullet\"><strong>1<\/strong>*<strong><a href=\"https://www.seeedstudio.com/Seeeduino-XIAO-Arduino-Microcontroller-SAMD21-Cortex-M0+-p-4426.html\" rel=\"nofollow noopener noreferrer\">Seeed Studio XIAO SAMD21<\/a><\/strong><\/li><li data-list=\"bullet\"><strong>1*<a href=\"https://www.ebay.com/itm/385901699626\" rel=\"nofollow noopener noreferrer\">Micro-SD card<\/a> <\/strong>(<em>Here I am using an 8GB Micro-SD it is overkill, you can go with the lower capacity<\/em>)<\/li><li data-list=\"bullet\"><strong>4*<a href=\"https://www.ebay.com/itm/153460815988\" rel=\"nofollow noopener noreferrer\">6mm x 6mm x 9mm Micro switch push button <\/a><\/strong> <em>( select the height of 9mm)<\/em><\/li><li data-list=\"bullet\"><strong>3*<a href=\"https://www.ebay.com/itm/355173930633\" rel=\"nofollow noopener noreferrer\">M3 20mm CSK screw <\/a><\/strong> <em>( select length from the dropdown)<\/em><\/li><li data-list=\"bullet\"><strong>4*<a href=\"https://www.ebay.com/itm/355173930633\" rel=\"nofollow noopener noreferrer\">M3 12mm CSK screw<\/a><\/strong> <em>( select length from the dropdown)<\/em><\/li><li data-list=\"bullet\"><strong>2*<a href=\"https://www.ebay.com/itm/355173930633\" rel=\"nofollow noopener noreferrer\">M3 16mm<\/a><\/strong><a href=\"https://www.ebay.com/itm/355173930633\" rel=\"nofollow noopener noreferrer\"> <\/a><strong><a href=\"https://www.ebay.com/itm/355173930633\" rel=\"nofollow noopener noreferrer\">CSK screw<\/a><\/strong> <em>( select length from the dropdown)<\/em><\/li><li data-list=\"bullet\"><strong>3*<a href=\"https://www.ebay.com/itm/312347732958\" rel=\"nofollow noopener noreferrer\">M3 Nuts<\/a><\/strong> <em>(select length from the dropdown) <\/em><\/li><li data-list=\"bullet\"><strong><a href=\"https://www.ebay.com/itm/274963959743\" rel=\"nofollow noopener noreferrer\">5-core wire 4mm OD x 500mm length<\/a><\/strong><em> (I am repurposing my old USB cable for this it is a fast-charging cable with 6 cores )<\/em><\/li><\/ol><p><strong>Tools<\/strong><\/p><ol><li data-list=\"bullet\">Soldering iron<\/li><li data-list=\"bullet\">Allen key set<\/li><li data-list=\"bullet\">Nose plier<\/li><li data-list=\"bullet\">Glue gun<\/li><li data-list=\"bullet\">Wire cutter/wire stripper<\/li><li data-list=\"bullet\">Heat shrink tube<\/li><li data-list=\"bullet\">Multimeter<\/li><li data-list=\"bullet\">Zip Ties (black)<\/li><li data-list=\"bullet\">3d printer ( 3d printing service )<\/li><\/ol>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FJIAB0DLQ0XCTTY.jpg",
+        "modifiedDate": "2023-12-11 23:14:50.0",
+        "width": 3170,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FW3/5VK8/LQ0XCTUG/FW35VK8LQ0XCTUG.jpg",
+        "imageNotes": [],
+        "id": "FW35VK8LQ0XCTUG",
+        "height": 2617
+    },
+    "maxStepsAllowed": 151,
+    "id": "ENDSKG6LPVH1IJG",
+    "editVersion": 1141,
+    "homePageFeaturedDate": "2023-12-12 07:10:08.0",
+    "views": 21245,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "heyshai",
+    "comments": 32,
+    "finalistContestEntries": [{
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/FV4/DVXW/LMT6O0MX/FV4DVXWLMT6O0MX.jpg",
+        "urlString": "noise23",
+        "bannerUrl": "https://content.instructables.com/FV4/DVXW/LMT6O0MX/FV4DVXWLMT6O0MX.jpg",
+        "bannerFileId": "FV4DVXWLMT6O0MX",
+        "title": "Make Some Noise Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "prizeCount": 21,
+        "bannerUrlLarge": "https://content.instructables.com/FV4/DVXW/LMT6O0MX/FV4DVXWLMT6O0MX.jpg",
+        "prizeLevel": "Judges Prize",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/FV4/DVXW/LMT6O0MX/FV4DVXWLMT6O0MX.jpg",
+        "hasAppleProducts": false,
+        "id": "V9FS51DLMT6O0N6",
+        "state": "closed",
+        "deadline": "2023-12-11 23:59:00",
+        "startDate": "2023-10-16 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "author": {
+        "downloadUrl": "https://content.instructables.com/F0N/9MEY/MKZYXHCZ/F0N9MEYMKZYXHCZ.png",
+        "about": "As I explore the exciting world of electronics, I can't help but feel a sense of wonder and amazement at the incredible things I discover!",
+        "socialHandles": [
+            {
+                "handle": "@gokuxmaker",
+                "title": "Instagram"
+            },
+            {
+                "handle": "@gokuxmaker",
+                "title": "YouTube"
+            }
+        ],
+        "id": "MJKQLPFJ4OFO5N0",
+        "screenName": "gokux",
+        "isAdmin": false,
+        "followersCount": 394,
+        "recent": [
+            {
+                "urlString": "Power-Check-for-18650-Batterys",
+                "downloadUrl": "https://content.instructables.com/FPB/8RT3/MX82TUPK/FPB8RT3MX82TUPK.jpg",
+                "title": "Power Check for 18650 Battery's"
+            },
+            {
+                "urlString": "Spooky-Keychain-Arcade",
+                "downloadUrl": "https://content.instructables.com/F2E/9NDV/MVRCCKI2/F2E9NDVMVRCCKI2.jpg",
+                "title": "Spooky Keychain Arcade"
+            },
+            {
+                "urlString": "Bear-Byte-a-Cute-Little-System-Resource-Monitor-fo",
+                "downloadUrl": "https://content.instructables.com/FDS/2ICC/MVJRMXQF/FDS2ICCMVJRMXQF.png",
+                "title": "Bear Byte: a Cute Little System Resource Monitor for Your PC."
+            },
+            {
+                "urlString": "Vibe-Pad",
+                "downloadUrl": "https://content.instructables.com/FE8/S8UR/MRCQBOD0/FE8S8URMRCQBOD0.jpg",
+                "title": "Vibe Pad \u2014 a 4-Button Bluetooth Macro Keyboard for AI Coding"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 101,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "cFover.jpg",
+                "modifiedDate": "2023-12-11 23:14:41.0",
+                "width": 3170,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FJI/AB0D/LQ0XCTTY/FJIAB0DLQ0XCTTY.jpg",
+                "imageNotes": [],
+                "id": "FJIAB0DLQ0XCTTY",
+                "height": 2617
+            }],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/",
+            "id": "SF5GCEALPVH1JZE",
+            "title": "Digital Bicycle Horn With Customizable Sound",
+            "body": "<iframe allowfullscreen=\"true\" class=\"ql-video\" data-wat-video-found=\"true\" frameborder=\"0\" id=\"waf_detected_youtube0\" src=\"https://www.youtube.com/embed/_xcMSQTjvQg?si=eAicsppw_UCiIbU5&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com\"><\/iframe><p class=\"ql-align-justify\">in this project, we are going to make a digital bicycle horn with customizable sounds, we can produce up to 4 different sounds, and each track is saved on a micro-SD card in .mp3/wav format, we have 4 button inputs for playing sounds, each button is assigned to each track in the micro-SD card. also, it has a rechargeable battery, you can charge the battery with USB C, I also include a battery recharge indicator LED on the back side, and there is a small switch for ON/OFF. it is made from readily available components and completely 3d printable body parts.<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/SR6D7685oLxi8pUBcTAZoJFq1pV47fsoq72J-YINUaDfFeC83zTZAL3ZGLWvcszawSoyL6QuyDqll12k__YncydFulLoWu92lLdpl6iMWxZxdQPdX9NcLcbPo1g_r7nOjfKUcRghZhy6jnaL-HeHtMU\"><\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 72,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "fution 360 cover image.jpg",
+                    "modifiedDate": "2023-12-08 23:53:13.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F3V/U4GR/LPWN0FN9/F3VU4GRLPWN0FN9.jpg",
+                    "imageNotes": [],
+                    "id": "F3VU4GRLPWN0FN9",
+                    "height": 2116
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FBI/28T1/LPWN0GR4/forge-derivs/eefd2c791/BUTTON-CAP.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "BUTTON-CAP.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:33:52.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FRT/A7UY/LPWN2PWY/FRTA7UYLPWN2PWY.png",
+                        "imageNotes": [],
+                        "id": "FRTA7UYLPWN2PWY",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "BUTTON CAP.stl",
+                    "modifiedDate": "2023-12-09 03:33:34.0",
+                    "downloadUrl": "https://content.instructables.com/FBI/28T1/LPWN0GR4/FBI28T1LPWN0GR4.stl",
+                    "id": "FBI28T1LPWN0GR4",
+                    "embedResourceUrl": "https://content.instructables.com/FBI/28T1/LPWN0GR4/FBI28T1LPWN0GR4.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FYP/66XK/LPWN0GR8/forge-derivs/0239ae111/BUTTON-MOUNT.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "BUTTON-MOUNT.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:33:55.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FLN/G8KQ/LPWN2PWZ/FLNG8KQLPWN2PWZ.png",
+                        "imageNotes": [],
+                        "id": "FLNG8KQLPWN2PWZ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "BUTTON MOUNT.stl",
+                    "modifiedDate": "2023-12-09 03:33:36.0",
+                    "downloadUrl": "https://content.instructables.com/FYP/66XK/LPWN0GR8/FYP66XKLPWN0GR8.stl",
+                    "id": "FYP66XKLPWN0GR8",
+                    "embedResourceUrl": "https://content.instructables.com/FYP/66XK/LPWN0GR8/FYP66XKLPWN0GR8.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F7I/CBNN/LPWN0GRD/forge-derivs/e36fed1b1/BUTTON-PAD-MAIN-BODY.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "BUTTON-PAD-MAIN-BODY.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:33:59.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FGR/7MBI/LPWN2PX0/FGR7MBILPWN2PX0.png",
+                        "imageNotes": [],
+                        "id": "FGR7MBILPWN2PX0",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "BUTTON PAD MAIN BODY.stl",
+                    "modifiedDate": "2023-12-09 03:33:38.0",
+                    "downloadUrl": "https://content.instructables.com/F7I/CBNN/LPWN0GRD/F7ICBNNLPWN0GRD.stl",
+                    "id": "F7ICBNNLPWN0GRD",
+                    "embedResourceUrl": "https://content.instructables.com/F7I/CBNN/LPWN0GRD/F7ICBNNLPWN0GRD.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FBD/8ZZR/LPWN0GRE/forge-derivs/4a6614b21/BUTTON-SUPPORT.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "BUTTON-SUPPORT.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:33:59.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FGW/I20Y/LPWN05SM/FGWI20YLPWN05SM.png",
+                        "imageNotes": [],
+                        "id": "FGWI20YLPWN05SM",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "BUTTON SUPPORT.stl",
+                    "modifiedDate": "2023-12-09 03:33:39.0",
+                    "downloadUrl": "https://content.instructables.com/FBD/8ZZR/LPWN0GRE/FBD8ZZRLPWN0GRE.stl",
+                    "id": "FBD8ZZRLPWN0GRE",
+                    "embedResourceUrl": "https://content.instructables.com/FBD/8ZZR/LPWN0GRE/FBD8ZZRLPWN0GRE.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FYU/083Z/LPWN0GRS/forge-derivs/0e586f3c1/cycle-bell-v1.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "cycle-bell-v1.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:34:11.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FZS/9NOO/LPWN0GTT/FZS9NOOLPWN0GTT.png",
+                        "imageNotes": [],
+                        "id": "FZS9NOOLPWN0GTT",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "cycle bell v1.step",
+                    "modifiedDate": "2023-12-09 03:33:42.0",
+                    "downloadUrl": "https://content.instructables.com/FYU/083Z/LPWN0GRS/FYU083ZLPWN0GRS.step",
+                    "id": "FYU083ZLPWN0GRS",
+                    "embedResourceUrl": "https://content.instructables.com/FYU/083Z/LPWN0GRS/FYU083ZLPWN0GRS.step",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FWW/JIZH/LPWN0GS0/forge-derivs/8db465ed1/cycle-mount.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "cycle-mount.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:34:06.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FFL/M1K0/LPWN2PX1/FFLM1K0LPWN2PX1.png",
+                        "imageNotes": [],
+                        "id": "FFLM1K0LPWN2PX1",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "cycle mount.stl",
+                    "modifiedDate": "2023-12-09 03:33:43.0",
+                    "downloadUrl": "https://content.instructables.com/FWW/JIZH/LPWN0GS0/FWWJIZHLPWN0GS0.stl",
+                    "id": "FWWJIZHLPWN0GS0",
+                    "embedResourceUrl": "https://content.instructables.com/FWW/JIZH/LPWN0GS0/FWWJIZHLPWN0GS0.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FTD/XEK9/LPWN0GSJ/forge-derivs/2bf1e7df1/MAIN-BODY.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "MAIN-BODY.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:34:06.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F7W/DPIY/LPWN0GTS/F7WDPIYLPWN0GTS.png",
+                        "imageNotes": [],
+                        "id": "F7WDPIYLPWN0GTS",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "MAIN BODY.stl",
+                    "modifiedDate": "2023-12-09 03:33:44.0",
+                    "downloadUrl": "https://content.instructables.com/FTD/XEK9/LPWN0GSJ/FTDXEK9LPWN0GSJ.stl",
+                    "id": "FTDXEK9LPWN0GSJ",
+                    "embedResourceUrl": "https://content.instructables.com/FTD/XEK9/LPWN0GSJ/FTDXEK9LPWN0GSJ.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FKW/89YM/LPWN0GSU/forge-derivs/b0df27981/SPEAKER-GRILL.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "SPEAKER-GRILL.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:34:07.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWD/TH55/LPWN1LZB/FWDTH55LPWN1LZB.png",
+                        "imageNotes": [],
+                        "id": "FWDTH55LPWN1LZB",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "SPEAKER GRILL.stl",
+                    "modifiedDate": "2023-12-09 03:33:46.0",
+                    "downloadUrl": "https://content.instructables.com/FKW/89YM/LPWN0GSU/FKW89YMLPWN0GSU.stl",
+                    "id": "FKW89YMLPWN0GSU",
+                    "embedResourceUrl": "https://content.instructables.com/FKW/89YM/LPWN0GSU/FKW89YMLPWN0GSU.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F00/6PCO/LPWN0GUU/forge-derivs/39a318f81/FRONT-COVER.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FRONT-COVER.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2023-12-09 03:36:34.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FJ1/LC5M/LPWN2RWB/FJ1LC5MLPWN2RWB.png",
+                        "imageNotes": [],
+                        "id": "FJ1LC5MLPWN2RWB",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "FRONT COVER.stl",
+                    "modifiedDate": "2023-12-09 03:36:16.0",
+                    "downloadUrl": "https://content.instructables.com/F00/6PCO/LPWN0GUU/F006PCOLPWN0GUU.stl",
+                    "id": "F006PCOLPWN0GUU",
+                    "embedResourceUrl": "https://content.instructables.com/F00/6PCO/LPWN0GUU/F006PCOLPWN0GUU.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step1/Modeling-in-Autodesk-Fusion-360/",
+            "id": "SE9VGHBLPVH1JZF",
+            "title": "Modeling in Autodesk Fusion 360",
+            "body": "<p class=\"ql-align-justify\">Used Fusion 360 to plan and design my project. The main body is designed to hold the battery and electronics without needing screws\u2014it just snaps into place. To make sure everything stays secure, I used some hot glue. The button pad is also completely 3d printed including the button caps. I found some accurate models of the modules online. that made the design process much easier, all design files are given below<\/p><iframe allowfullscreen=\"true\" frameborder=\"0\" height=\"600\" mozallowfullscreen=\"true\" src=\"https://myhub.autodesk360.com/ue2b10917/shares/public/SH512d4QTec90decfa6e6cbef34006802503?mode=embed\" webkitallowfullscreen=\"true\" width=\"800\"><\/iframe>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step1/Modeling-in-Autodesk-Fusion-360/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 42,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "IMG_20231210_102126.jpg",
+                "modifiedDate": "2023-12-11 01:48:08.0",
+                "width": 4246,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FLK/6B2W/LPZHVUAF/FLK6B2WLPZHVUAF.jpg",
+                "imageNotes": [],
+                "id": "FLK6B2WLPZHVUAF",
+                "height": 3185
+            }],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step2/3d-Printing/",
+            "id": "S5SX2PPLPWN0GV9",
+            "title": "3d Printing",
+            "body": "<p>I 3D printed all of this in PLA+ from Numakers&nbsp;. I used black and orange filament. which is a great combination. 0.2mm layer height and 100% infill, if you don't have a 3d printer you can find online 3d printing services&nbsp;<\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step2/3d-Printing/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 76,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step3/Voltage-Setting-on-MT3608/",
+            "id": "SPPN3T0LPZHVUEG",
+            "title": "Voltage Setting on MT3608",
+            "body": "<p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/kB9Yv0n4EQn9vWI6VA7wLNqSeV_leOWuLtdtU58zzD1JoGRHLXs9KgGQ5fPDe68Or92wzwwkuFX4y16ZTrEUbf-C6DOZfDqF5zMd1aTWirHXl-XhotF0_omclXzQZsvPx2-sGvWtWsNn1PollwNcCaY\"><\/strong><\/p><p class=\"ql-align-justify\">Before assembling we need to preset the voltage on MT3608, if you buy a new module you need to turn the potentiometer around 20 times or more in a counterclockwise position and then once you get the regulated voltage at the output you can use the module. Connect your battery to VIN+ and VIN- and set the voltage to 5v. measure it from the OUT+ and OUT- using a multimeter after that remove the battery input<\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step3/Voltage-Setting-on-MT3608/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 57,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step4/Removing-Header-Pins-From-MP3-TF-16P/",
+            "id": "SRCDON7LQ0XBUQ6",
+            "title": "Removing Header Pins From MP3-TF-16P",
+            "body": "<p><strong><img src=\"https://lh7-us.googleusercontent.com/duFEVoycJ88MlYXXuJP-VIlEHGwp5n1wBRpyq-jcxfL_cO8q-1WjEM8qlInJtP2NRPUXpOSCXfSnWG2tfi7pEb1aMAUNxsmnlhOeXNMQpNqhWvvHXkh1kv5w_xVckr157HWPcvhSwFnq90QF0owXngE\"><\/strong>MP3-TF-16P always comes with a header pin pre-soldered but we need to remove it for this project, it is not easy if you don't have the right tools, I used a combination of desoldering pump and plier for removing the header pins. Try not to damage related components from the PCB. <a href=\"https://www.youtube.com/shorts/LTQsP5CPmRM\" rel=\"nofollow noopener noreferrer\">This tutorial helps me <\/a>a lot<\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step4/Removing-Header-Pins-From-MP3-TF-16P/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 321,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step5/Uploading-Code-to-XIAO/",
+            "id": "SXCCUG4LQ0XBUQ7",
+            "title": "Uploading Code to XIAO",
+            "body": "<p><strong><img src=\"https://lh7-us.googleusercontent.com/KpPOsTd-BZSu5h1KZzE-gGSd4aqi5Jf4g_smfLQbOXLE2_7X4p6Dl8CrJ5BQXyfqvHTtEvxzxLfQHI400nzesmhjFF3VLZ48dbc0uOEJ-DPMyqJGHvjdAo_eH92WqWkYcH2SUV3ixeEKO2UWO-afeZQ\"><\/strong><\/p><p class=\"ql-align-justify\">I always like to upload the code to the microcontroller before assembly. Here we are using a tiny Xiao SAMD21 from the Seeed studio, It carries the powerful ATSAMD21G18A-MU which is a low-power microcontroller.<\/p><p class=\"ql-align-justify\">Use full tutorials<\/p><ul> <li class=\"ql-align-justify\"><a href=\"https://www.youtube.com/watch?v=pTwEnckaPYY&amp;t\" rel=\"nofollow noopener noreferrer\">How to configure Xiao for Arduino IDE<\/a><\/li> <li class=\"ql-align-justify\"><a href=\"https://www.youtube.com/watch?v=PBdqgHj_AkU&amp;t\" rel=\"nofollow noopener noreferrer\">More info about MP3-TF-16P<\/a><\/li><\/ul><p><br><\/p><p class=\"ql-align-justify\">After adding Xiao board to IDE we need to install the library for MP3-TF16P, a useful tutorial for installing the library <a href=\"https://youtu.be/PBdqgHj_AkU?t=292\" rel=\"nofollow noopener noreferrer\">link<\/a><\/p><p class=\"ql-align-justify\">Here is the code for our project. upload it to Xiao<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">#include \"Arduino.h\"<br>#include \"SoftwareSerial.h\"<br>#include \"DFRobotDFPlayerMini.h\"<br><br><br>#define RX D6 // RX pin of DFPlayer Mini connected to &nbsp;digital pin 6<br>#define TX D7 // TX pin of DFPlayer Mini connected to &nbsp;digital pin 7<br><br><br>#define BUTTON_1 D0 // Digital pin for button 1<br>#define BUTTON_2 D1 // Digital pin for button 2<br>#define BUTTON_3 D2 // Digital pin for button 3<br>#define BUTTON_4 D3// Digital pin for button 4<br><br><br>SoftwareSerial mySoftwareSerial(RX, TX); // Create a SoftwareSerial object<br>DFRobotDFPlayerMini myDFPlayer; // Create a DFPlayerMini object<br><br><br>void setup() {<br>&nbsp; mySoftwareSerial.begin(9600); // Start the software serial communication<br>&nbsp; Serial.begin(9600); // Start the serial monitor for debugging<br><br><br>&nbsp; if (!myDFPlayer.begin(mySoftwareSerial)) { // Initialize DFPlayer Mini<br>&nbsp; &nbsp; Serial.println(\"Unable to begin:\");<br>&nbsp; &nbsp; Serial.println(\"1.Please recheck the connection!\");<br>&nbsp; &nbsp; Serial.println(\"2.Please insert the SD card!\");<br>&nbsp; &nbsp; while(true);<br>&nbsp; }<br><br><br>&nbsp; // Set volume (0 to 30)<br>&nbsp; myDFPlayer.volume(30);<br><br><br>&nbsp; pinMode(BUTTON_1, INPUT_PULLUP); // Set button pins as inputs with internal pull-up resistors<br>&nbsp; pinMode(BUTTON_2, INPUT_PULLUP);<br>&nbsp; pinMode(BUTTON_3, INPUT_PULLUP);<br>&nbsp; pinMode(BUTTON_4, INPUT_PULLUP);<br>}<br><br><br>void loop() {<br>&nbsp; if (digitalRead(BUTTON_1) == LOW) {<br>&nbsp; &nbsp; playSong(1); // Function to play song 1<br>&nbsp; &nbsp; delay(500); // Add a small delay to prevent multiple triggers with one press<br>&nbsp; } else if (digitalRead(BUTTON_2) == LOW) {<br>&nbsp; &nbsp; playSong(2); // Function to play song 2<br>&nbsp; &nbsp; delay(500);<br>&nbsp; } else if (digitalRead(BUTTON_3) == LOW) {<br>&nbsp; &nbsp; playSong(3); // Function to play song 3<br>&nbsp; &nbsp; delay(500);<br>&nbsp; } else if (digitalRead(BUTTON_4) == LOW) {<br>&nbsp; &nbsp; playSong(4); // Function to play song 4<br>&nbsp; &nbsp; delay(500);<br>&nbsp; }<br>}<br><br><br>void playSong(uint8_t track) {<br>&nbsp; myDFPlayer.play(track); // Play the specified track number<br>&nbsp; Serial.print(\"Playing track \");<br>&nbsp; Serial.println(track);<br>}<br><br><br><\/pre><p><br><\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step5/Uploading-Code-to-XIAO/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 22,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step6/Wiring-Diagram/",
+            "id": "S8Q4DFTLQ0XBUQ8",
+            "title": "Wiring Diagram",
+            "body": "<p><img src=\"https://lh7-us.googleusercontent.com/RNJe-zLZZOzr9EXp3TQkvhsRb_e0A5qnuTbiPgAU0NG_xNt-v2ESjSP5bxgTvpLN80gvLV5nVl-14KDOAii310Av_qZyVVAxphhcI3Bz_vlAuo5Dy_gT0fqnKBu5MyFbrxFRqtlj5ulpPbcdE5CvKrA\"><\/p><p class=\"ql-align-justify\">Now we can start the assembly.All components are placed in the side wall for utilizing the space and easy wiring&nbsp;<\/p><p class=\"ql-align-justify\">Let's begin<\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step6/Wiring-Diagram/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 383,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step7/Speaker-Unit-Assembly/",
+            "id": "SQ71UNHLQ0XBUQ9",
+            "title": "Speaker Unit Assembly",
+            "body": "<p class=\"ql-align-justify\"><strong><u>Step 1<\/u><\/strong><\/p><p class=\"ql-align-justify\">Remover the 2 charging status led<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/zrCcrbbBsxeAaocXvga_6E_8Szo5VAPUWTW-lKP5WQ40XpkSMYsFw3GPPWRY7j8DoPhIFVTB6VFkUXmxJ4okowjYzQu2S5oTsh1WVk-1HTIxuT6SUaCbtwtLWlZFQa0UKWD40BSVVBXLZMZ_LFawZjw\"><\/strong><\/p><p class=\"ql-align-justify\"><strong><u>Step 2<\/u><\/strong><\/p><p class=\"ql-align-justify\">Connect wires for 2 led +ve terminals is common , and one -ve for red and -ve on blue<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/xnmBc95UZiCTudWIBXmicheQesJiDDdXdFlMS4aa3jT9MyAR0RTUwnd357fqGB3sfMHZg8AneutbZLc1fLgGjOnsvWNBobGrImNKNNxqI1dXAf7cQSbqsZzUFR8mdOw1opxbIC71Eu4_YtKunmXIKu8\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 3<\/u><\/strong><\/p><p class=\"ql-align-justify\">Connect the led wires to the BMS<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/6vqXQHWO7YUyA5OFMwYW6OCxPbL7no-NPcr2l-v_TOJ8BrgQ2w5H-2fMjUG-Ijz49U8iAKD9GilMeMXBGghf7Rq3nKSn4qTRhmTagcxr0Sb7Y2Hp7XqZq2T2Ws3YtlBGBeqIhQ69_cqWxdj6Vhjx-OE\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 4<\/u><\/strong><\/p><p class=\"ql-align-justify\">Push down the BMS and LED through the 3d print using a nose plier. Don't damage the led&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/t5NaLyBb_tKnwJD7HBNNf-s_6Qhx2sSTRMLznQJ1os-rbvCyrBAzrJs0LjZFtnvYIMmhFRagLV7MGQPZoIr_M78ep8M30qje_w64zXnRj-JsWiMkztLgjIG880ibBbjKjgPpAPKV-DZ4dStUykbOR68\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 5<\/u><\/strong><\/p><p class=\"ql-align-justify\">We need to wire up the battery to the BMS, connect the +ve terminal of the battery to the B+ of BMS and -Ve to the B-, soldering place the battery on a 3d printed slot&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/DeVnONIfuC-rHz67NyNrSeUllSUOYe_XFH_t8wdQu_w0w1URX9SkUeNfUT-K0tvHUjagCF-Yz3q2hJ8gvwwXih64cBhGSkPAXNYpDmUGJnFFgGk_cXiPnotd2-7LHYOyoajGTkcyjv2LHLQvG9jyUjg\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 6<\/u><\/strong><\/p><p class=\"ql-align-justify\">Solder two wires to the power switch, push in the power switch to the 3d printed slot<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/Sz0pjTs9z8_BMMXRnwAmfA109KMdX8v03nLzK9gQosMKOX6pybJsjKTjFPbjDLTzxx98OcQYmWdGfx_a27EzhOIHZiFX35sNbL5ktcHyCi99OCkBwjLIEH53yYxoK1nGIJJpoPRdIOnhileB1FasdLI\"><\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/91nXa8aUKHj0H19QwbSuJ0pNSn_LGAqIAhD9Lk_Q2PYT9QuYkrLVmPXjhY_Ruiopj3A5bG7tYoTPSkX5Fa7EW2KeDtl0iB2QfXdCbrukeg7oQwY1kPz6xKQj8h7l7Fe-ypNdd5n0KGskYxfUhPo6Eek\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 7<\/u><\/strong><\/p><p class=\"ql-align-justify\">Connect the BMS OUT+ to the VIN+ of MT3608 and VIN- to the second terminal of the power switch , you can insert MT3608 into the 3d printed slot<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/g6a3i1_S0bqDnWwppsr_ZXtIf33kWn6oU76sv2Wgg92M9giUjmRzCobmNHL6lM-11w1usd1sWhConACLl1wYGV1pMn5MCXfW74MWbJ9dzkS_Yfwa3sI3i2O7DD4b1JOTgItF7DsuXuzJ3u5v270Yj2E\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 8<\/u><\/strong><\/p><p class=\"ql-align-justify\">Pre-soldered the wires for the xiao with an appropriate length of the wire&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/YxlmvJU049h4zLAR_3gsynW7IhEOSIVQoT_p5bLbHgEt5hrNnl3j5rvp-xrBYUPvVsFvw39VAVF6vVJIhG4wT5KGbUwdC5bSw8vNOvHfTozdG4c5-X-Q4A8m4201EHyCejCf4FMGX5_wevjggMyTMm4\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 9<\/u><\/strong><\/p><p class=\"ql-align-justify\">Strip down 20mm of wire from the 5-core wire<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/vBMEqKCwFENVdS47Z1qd0S-Tb20rk606PpN3pB8MAhBLASLLdkHumYPMMeJmVW6V0IfZUL93PMZug0tVk6efTCImtKrQWs0hIkrna_K49wKw4kDaqxIU91CZsW8hgc5Z0WxITGY-33cBEQKGkQRCRtw\"><\/p><p class=\"ql-align-justify\"><br><\/p><p class=\"ql-align-justify\"><strong><u>Step 10<\/u><\/strong><\/p><p class=\"ql-align-justify\">Run the wire through the hole in the main body&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/pFHk_J5C1w0EyFT0Ynxdkx0_5GPnQco7ybRyjcN_5rOMbZbDWOQKjR20i5RTfVN1x-9mJeqkWWEGW4in3Liqx46ZCy73TScWlziu6XcFTtcykwLlmZ8h3P4TvTf1O53QsjDb1qFb-IwMHP00Gwx4044\"><\/p><p class=\"ql-align-justify\"><br><\/p><p class=\"ql-align-justify\"><strong><u>Step 11<\/u><\/strong><\/p><p class=\"ql-align-justify\">Connect the 5 core wire to GND, D0,D1,D2,D3 pins of the xiao<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/SQ3BsW-gb5Nl7eZGVapoCXX2wt-4aci-CBY3zGuxKykhEY-uNl2r-YKcj5GzuXtVFP_f97O-S7xeFCT3PzzAiGlevqXqjbm96r78PjUFD-21JV6u-b6-0Towq7cAS2o-UioHaNsXt2zerP3_rhhPLX0\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 12<\/u><\/strong><\/p><p class=\"ql-align-justify\">Push down the wire and xiao into the 3d printed slot and glue the 5-core wire and xiao with a hot glue gun&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/OAghJbNBQR7ntV4QAhdWqLHZMlnzF8GiazT15fzMdNf4kukYzyExcfqI5xd2a6MoX9omgWhAWWo0y4KftivwaF3ygPkWuKXQoNE_6i9h_V3mmuWVZRaZ67hT1_cYizGoWMTFN-QplZYJvRRznuLOVt8\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 13<\/u><\/strong><\/p><p class=\"ql-align-justify\">Connect the VUSB and GND of Xiao to the +VOUT and -VOUT&nbsp; of MT3068 respectively. After that, we can connect Xiao and MP3-TF-16P. Xiao D6 and D7 to RX and TX pin of MP3-TF-16P, xiao VUSB, and GND to the VCC and GND of MP3-TF-16P. Also, solder two wires from MP3-TF-16P for the speakers.<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/VdH63RRwI7zNj4H88LX_6x0kh6Y0_O1PAGo6oC8X18VsFlrW9ScUh2FaqdtKTdzbQNt6FWvMhhB8-TyB6iA70npd-giUAKWVR81Tw29-yJ0ol30wwbJQ4_-SWCGPBhMGualq7C4y9B7YU-H62sTXX8k\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 14&nbsp;<\/u><\/strong><\/p><p class=\"ql-align-justify\">After completing the wiring we can glue the MP3-TF-16P to the 3D-printed slot&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/xzExDGAz73sBD9kYmscFTSLpsX-MqPnPFr75NH6kWNc7uNcv5RBelAFDHgoLRE9PcXH0QX3L5iPzwBd-GGNNLeejxubxa85YtUcR8Jp16yd-pCGPK_d9MAFn1IvM4FWKYJqcMl_Bq43_w7KtES228E4\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 15<\/u><\/strong><\/p><p class=\"ql-align-justify\">Connect the speaker&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/jHm3nGRKoynmNKp4wwBjUA7V1MNmkdGYZrH91Tp4aBigtpZ96jaWQA4i6AIP1MVu8LqSxuv0TM5-5n40jX6Fdt6Ho-QBii3Vmi67XXTZaYQ-4oSYvxo9vHLyOJOWPqBXPvEw51GO9SA_5BjPStV0H4E\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 16&nbsp;<\/u><\/strong><\/p><p class=\"ql-align-justify\">Place the speaker inside the main body and align the screw holes&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/aDC7F7ptFYXGTHKdhUTFW4FzaEFwM02ymOaC5SdYJMcWRWwz-K5vEzbRHnAmqKR4J0y75RvdFP1lHTaGf31FpEcYGayObNISnw590ySimkcsVvkvRbiFrMru2yQTvgF2ASvJd5w1Q6NM_t05kWoih4k\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 17<\/u><\/strong><\/p><p class=\"ql-align-justify\">Insert the speaker grill into the front cover<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/4Fayu0lKWfCi_vHHQHLDf8r4w3HmvGgXhs0vzC2xatCoo3dXbDF7txaMFQWtidQrFG0gR9H-1BliPaFdEgIeW6HW8y52u-PPGr87nySFxEcFhS6TaUGA-cvHomLWemM8y_sJbHID47-H_KKsxSyN33E\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 18<\/u><\/strong><\/p><p class=\"ql-align-justify\">Screw in the front cover to the main body with M3*12mm<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/_6wcjth2UzEWagSJ-_-jmqQInD-bgbmiN3iK150FomqXrbka9aPb93UavHkFRptM82r8t9T4rjuYhIGO0D6hTA8rOcdmB7EvR8KVV_YsPJ4gFItwV-bMEKyBogWmLW9FSHNS2K17I17vxY5iVCCwyHo\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 19<\/u><\/strong><\/p><p class=\"ql-align-justify\">Insert a m3 nut into the slot in the mounting point&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/GtWTkHGhtV278w9uP3AYxwcbY085VFEBGfVdGi77DHYtwDA60L9ZmbpH6WXDOyMXePhzXbXzQEn7e0jcJvYqT0XZ8m__o5h4rR0LTM4E2F53lE-NDQbrYD-TdJQTATnmuU6Gat_rLviS4o4TawCiCrA\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 20<\/u><\/strong><\/p><p class=\"ql-align-justify\">Put the bicycle mount to the main speaker body and tighten it with M3*20mm screws&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/8YE6Yu4UInI8oGbxdLo1FeZKFCJzRxNeGH7_U4BdgNitsV9_-_8RlpaIs2AqvpPrfnNh-i9GdiJ1RXYvSQx7_7LVk7QWhEtISSh2lAvpcOBXSzFcbQ4eE9m27aT5YLmTuqU6SfdpQe4hRUOk8duebTY\"><\/p><p class=\"ql-align-justify\"><strong><u>Step 21&nbsp;<\/u><\/strong><\/p><p class=\"ql-align-justify\">Insert the m3 nut into the mount&nbsp;<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/Ekhd8VeNvkhjJ4VDRvM6_7scwKut1X8NyEdgvTlatzDPtUYePwdoJiZgYhKqhgW5ZdBoRpCF00YhczSSwtpnc9uRj9Gk8eadwjwmBd1ydxVF-HvsBw70fLfixlClAEsFwoVf_ut-Eau-YdMjydsOlNc\"><\/strong><\/p><p class=\"ql-align-justify\">We just completed assembly of main speaker unit<\/p><p><br><\/p><p><br><\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step7/Speaker-Unit-Assembly/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 101,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step8/Button-Pad-Assembly/",
+            "id": "SNPV28ELQ0XCPRR",
+            "title": "Button Pad Assembly",
+            "body": "<p class=\"ql-align-justify\"><strong><u>Step 1&nbsp;<\/u><\/strong><\/p><p class=\"ql-align-justify\">Insert the four push buttons to the slot in the 3d printed button support&nbsp;<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/TyuYZw7RmZtEdPswIrxk7rEJ4J7d12MQFu1PLHT0oSBVbj4gTvGCHJN5ByWEUJvTZR-pxC3DmNOwhrofJHRYnOJhCSaDW-o07zlJUvIrNaoVkbHjutBnytDosIuU5ZpjNkbxArhKYKmg8v2kz1nPDdQ\"><\/strong><\/p><p class=\"ql-align-justify\"><strong><u>Step 2<\/u><\/strong><\/p><p class=\"ql-align-justify\">Push down all four button caps<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/pSfH2fJVDa1_YIgo5lh9X-JlaQpxvpHNoJM8byKCUK0TRMp-7_jSozJCxENx2VvYE8uJ1h8xFxtzsICTBEbEsWK3pF0o2n8Aoe4lcs3CVEu-MDZvIGRUHhT9fHrrt_KaaP5RSmRJG0yytx8-E5whotE\"><\/strong><\/p><p class=\"ql-align-justify\"><strong><u>Step 3<\/u><\/strong><\/p><p class=\"ql-align-justify\">Follow this wiring diagram&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/owHrHmJzKgdRihBrvATK-XlZrUSk3acITn0nA_Okd9Ubex9WeFVWLH0a9w6_PWVn_y4TJdcyv9vFZfyrPtn5Qd6bwFVHm_EpW1iy4ww2Sm0fC37aopdoT-CqW8SaFuZ6STS5fNckpizPPYnDOaktjyc\"><\/p><p class=\"ql-align-justify\">Connect all ground of buttons&nbsp;<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/bYY7_yS-8mf6MeoyVcMzj095garPXedUXOBIXj7mSUCEzP1TDop2bBc1F60Hqps_Fu4lCPxbt0MxkHUh5XkhCgR2BUBL88s9fY2pKa5TDBdJgB0UWHKr-0TwZN1YSWAjaXq7nsD3rQLpoR5tQHQyGC0\"><\/strong><\/p><p class=\"ql-align-justify\"><br><\/p><p class=\"ql-align-justify\"><strong><u>Step 4<\/u><\/strong><\/p><p class=\"ql-align-justify\">Push down the button assembly to the main body,run the cable through the hole in the main body, and cut the 5 core wire at the length of 25cm from the main speaker unit .solder all wires to the respective buttons,<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/W_JsD4HslwmoXHl08RWhEnkGhCEHErOBO4kFu3eQnaio8fQMLownOplgbIrBRhytDWaJZuaSdVlBOrkQPA7-mDl3Q37PgyQ0fmTELVjXk4zodW343MGdSu4Lhgvjqbbn-Hajs4n8-_idCo94Z96Oj9E\"><\/strong><\/p><p class=\"ql-align-justify\"><strong><u>Step 5<\/u><\/strong><\/p><p class=\"ql-align-justify\">Insert an m3 nut into the hole in the button mount&nbsp;<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/quszgH9DIGsLfo9EWRqd2rJPgGfJxVsJ2fVBF5T5dR_iLp4cNd4yRDggRcCcfjlo0gQn0haFSZz01Tkfwrg9z-pzL9o_dIEXyZpx9r05uVeVDt_npXpLIt88Ux5KAD5EYrj7p0qh__tNo-ulCggV-No\"><\/strong><\/p><p class=\"ql-align-justify\"><strong><u>Step 6&nbsp;<\/u><\/strong><\/p><p class=\"ql-align-justify\">Close down button assembly with two M3*16mm screws&nbsp;<\/p><p class=\"ql-align-justify\"><strong><img src=\"https://lh7-us.googleusercontent.com/BNVvK5Y9esLxnrcLmx55RPb0LqZGmacB4MPLmhbV8eNBzQE5cweDjrT2hQkOb3QTeh2XAcF-dQE9qUnL_lP4TCwJINDedo8AL34blLLje4YJL9XzHAIlr2MaB38BifSLb3m4-XAgaZ6kwuQxKTV-8ZQ\"><\/strong><\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step8/Button-Pad-Assembly/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 114,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step9/How-to-Program-the-Sounds/",
+            "id": "SVZJHIJLQ0XCSAU",
+            "title": "How to Program the Sounds",
+            "body": "<p class=\"ql-align-justify\"><strong>Step 1<\/strong><\/p><p class=\"ql-align-justify\">Connect SD card to a computer with card reader and &nbsp; format your sd card&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/de2U_B5wWHVxXlNmoEwhQ7E8rO37dIkNq0j07dM9IiPiVb_i4ak4Sw1_zjElcM4x3wgWcydrqY_LzerSYbVM2-lb9iEADzml5N-BTbTE5scI-yZu6pb42CxcmcLt2KrSnIQhYklHmetXOvtxchUAYdM\"><\/p><p class=\"ql-align-justify\"><strong>Step 2<\/strong><\/p><p class=\"ql-align-justify\">You can copy any MP3 or WAV audio to the Micro SD card ( NO TIME LIMITATION), i just copied about 4 audio files that I downloaded from the internet.&nbsp;<\/p><p class=\"ql-align-justify\">if you need to find a new sound you like,<\/p><ol> <li class=\"ql-align-justify\">Just search the sound effects in the YouTube&nbsp;<\/li> <li class=\"ql-align-justify\">Copy the video URL<\/li> <li class=\"ql-align-justify\">Find a <a href=\"https://ytmp3.nu/35eR/\" rel=\"nofollow noopener noreferrer\">YouTube to MP3 <\/a>online converter&nbsp;&nbsp;<\/li> <li class=\"ql-align-justify\">Past the URL<\/li> <li class=\"ql-align-justify\">Convert it to MP3 and download it&nbsp;<\/li> <li class=\"ql-align-justify\">Copy it to a Micro SD card&nbsp;<\/li><\/ol><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/p1Nj3f5j7GkLuxs5lzkdj1Fzz2JEd450bmHGh45L7E0md1iIJTbJA-FENUDFZWX1d_0nUuvD74CotMwTBOMng7jVxnwhnz1Iop92IIOIGhlnsD6AgpCflogGPcSldcZyzlCuJy1FUYiBdqkW2-g7TqE\"><\/p><p class=\"ql-align-justify\"><strong>Step 3<\/strong><\/p><p class=\"ql-align-justify\">Insert the micro SD card into the SD card slot, each track will be assigned to 4 buttons&nbsp;<\/p><p class=\"ql-align-justify\"><img src=\"https://lh7-us.googleusercontent.com/7Jad_OyBu33ObRPUu5LAED28Anx5bhvQkNMsEWSo3sXDNuM3qzP5BmVrodCMxeGvaGMW2iu_B0K5nyGGNfrNMtSsGBM5wFcbdIqF1-TE17JvtTmI6FZZXzQ3p-3BNk5LGL0I7hfr9sxY9GYc2D-KD3A\"><\/p><p><br><\/p><p><br><\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step9/How-to-Program-the-Sounds/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 16,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step10/How-to-Mount-It-to-the-Bicycle/",
+            "id": "SH16R5ULQ0XCSAV",
+            "title": "How to Mount It to the Bicycle",
+            "body": "<p><br><\/p><p>Watch the video that I made<strong>. It looks cinematic right ?😂<\/strong> ,I used two M3*20mm Scews <\/p><iframe allowfullscreen=\"true\" class=\"ql-video\" data-wat-video-found=\"true\" frameborder=\"0\" id=\"waf_detected_youtube1\" src=\"https://www.youtube.com/embed/_xcMSQTjvQg?si=tIMVaCsm5k0WSPKX&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com&amp;enablejsapi=1&amp;origin=https://www.instructables.com\"><\/iframe>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step10/How-to-Mount-It-to-the-Bicycle/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 96,
+            "files": [],
+            "showUrl": "/Digital-Bicycle-Horn-With-Customizable-Sound/step11/Final-Thoughts/",
+            "id": "SDUGKM5LQ0XCTQ0",
+            "title": "Final Thoughts",
+            "body": "<p><strong><img src=\"https://lh7-us.googleusercontent.com/tHKTGwybvYewWyWb6xgEGfGBbjFIE2vKfrLKFbuSMLtgX9EzE5CrYNn693aC8bNuQVcGvmKXqyLWK7yhVgCbTu0dLurs0zn-fkr9k35LwfIU0GS-8SHHqcDSyaLZ5iB1hQjM3W-EmM0w0K_fW1y8nKQ\"><\/strong>Well, we made it, it looks cool and unique, you can use it for more purposes than a horn, and you can record your voice to play in this. if you need to sell ice cream or some things in your bicycle/vehicle, you can play advertisement sounds in it. the possibilities are endless.<\/p><p><strong>Let me go for a ride with it, hope nobody will steal it this time 🕵🏽 😂 <\/strong><\/p><h3 class=\"ql-align-center\"><strong>If you found this project helpful or inspiring, consider buying me a coffee ☕<\/strong><\/h3><p class=\"ql-align-center\"><img alt=\"0_lHgOW3tB_MfDAlBf.png\" src=\"https://hackster.imgix.net/uploads/attachments/1919014/0_lhgow3tb_mfdalbf_sdw6xaar5G.png?auto=compress%2Cformat&amp;w=740&amp;h=555&amp;fit=max\"><\/p><p class=\"ql-align-center\">It really helps me keep building and sharing more open-source projects.<\/p><p class=\"ql-align-center\"><strong><u><a href=\"https://buymeacoffee.com/gokuxmaker\" rel=\"nofollow noopener noreferrer\">https://buymeacoffee.com/gokuxmaker<\/a><\/u><\/strong><\/p><p><br><\/p>",
+            "url": "https://www.instructables.com/Digital-Bicycle-Horn-With-Customizable-Sound/step11/Final-Thoughts/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "speakers",
+            "title": "Speakers",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/ENDSKG6LPVH1IJG",
+    "modifiedDate": "2026-01-05 22:42:31.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "cFover.jpg",
+            "modifiedDate": "2023-12-11 22:40:10.0",
+            "width": 3170,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FOM/7W1W/LQ0XCTOW/FOM7W1WLQ0XCTOW.jpg",
+            "imageNotes": [],
+            "id": "FOM7W1WLQ0XCTOW",
+            "height": 2617
+        },
+        {
+            "image": true,
+            "embedHtmlCode": "<iframe allowfullscreen=\"\" frameborder=\"0\" height=\"576\" src=\"https://www.youtube.com/embed/_xcMSQTjvQg?feature=oembed\" title=\"How to mount my DIY electronic bicycle bell\" width=\"1024\"><\/iframe>",
+            "downloadUrl": "https://content.instructables.com/F21/8D9C/LQ0XCSPH/F218D9CLQ0XCSPH.jpg",
+            "imageNotes": [],
+            "embedAuthor": "gokux",
+            "embedType": "VIDEO",
+            "name": "How to mount my DIY electronic bicycle bell",
+            "modifiedDate": "2023-12-11 20:29:43.0",
+            "width": 480,
+            "mosaic": false,
+            "id": "F218D9CLQ0XCSPH",
+            "embedResourceUrl": "https://www.youtube.com/watch?v=_xcMSQTjvQg",
+            "embedHost": "YouTube",
+            "height": 360
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "cdcvn (3 of 6).jpg",
+            "modifiedDate": "2023-12-11 01:48:49.0",
+            "width": 3736,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F3F/VA3D/LPZHVUBA/F3FVA3DLPZHVUBA.jpg",
+            "imageNotes": [],
+            "id": "F3FVA3DLPZHVUBA",
+            "height": 1970
+        },
+        {
+            "image": false,
+            "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FTZ/NXCB/LPWN0GS9/forge-derivs/33e7296d1/FRONT-COVER.svf\"><\/iframe>",
+            "embedCoverImage": {
+                "image": true,
+                "embedType": "NONE",
+                "name": "FRONT-COVER.svf.png01_thumb_200x200.png",
+                "modifiedDate": "2023-12-09 04:00:18.0",
+                "width": 200,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FJR/ZRI3/LPWN0U0F/FJRZRI3LPWN0U0F.png",
+                "imageNotes": [],
+                "id": "FJRZRI3LPWN0U0F",
+                "height": 200
+            },
+            "embedType": "RICH",
+            "name": "FRONT COVER.stl",
+            "modifiedDate": "2023-12-09 03:33:43.0",
+            "downloadUrl": "https://content.instructables.com/FTZ/NXCB/LPWN0GS9/FTZNXCBLPWN0GS9.stl",
+            "id": "FTZNXCBLPWN0GS9",
+            "embedResourceUrl": "https://content.instructables.com/ORIG/FTZ/NXCB/LPWN0GS9/FTZNXCBLPWN0GS9.stl",
+            "embedHost": "instructables.com"
+        }
+    ],
+    "suppliesFiles": [{
+        "image": true,
+        "embedType": "NONE",
+        "name": "cdcvn (1 of 1).jpg",
+        "modifiedDate": "2023-12-08 20:47:35.0",
+        "width": 2925,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FQN/H79X/LPWN0C8K/FQNH79XLPWN0C8K.jpg",
+        "imageNotes": [],
+        "id": "FQNH79XLPWN0C8K",
+        "height": 1949
+    }],
+    "status": "PUBLISHED",
+    "featuredDate": "2023-12-12 07:10:07.0"
+}
