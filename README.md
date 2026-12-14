@@ -192,6 +192,8 @@ and the computer do not both feed the 5 V line.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-xiao-digital-bicycle-horn/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=xiao-digital-bicycle-horn)
 - [Bill of Material (PDF)](docs/XIAO%20Digital%20Bicycle%20Horn%20with%204%20Custom%20Sounds%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/XIAO%20Digital%20Bicycle%20Horn%20with%204%20Custom%20Sounds%20-%20remix%20-%20Build%20Guide.pdf)
 
